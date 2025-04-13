@@ -21,18 +21,15 @@ def split_tex_file(input_file, output_folder):
     matches = problem_solution_pattern.findall(content + r"\section*{Problem}")
     print(len(matches))
     for i, (problem, solution, _) in enumerate(matches, start=1):
-        # Check if the content contains Asymptote environment
-        contains_asy = "\\begin{asy}" in problem or "\\begin{asy}" in solution
-
-        # Create the preamble with conditional inclusion of asymptote package
+         # Create the preamble with the required packages
         preamble = (
             "\\documentclass{article}\n"
             "\\usepackage{amsmath}\n"
+            "\\usepackage{amsfonts}\n"
+            "\\usepackage{cancel}\n"
+            "\\usepackage{asymptote}\n"
+            "\\begin{document}\n"
         )
-        if contains_asy:
-            preamble += "\\usepackage{asymptote}\n"
-
-        preamble += "\\begin{document}\n"
 
         # Create the content for an individual .tex file
         individual_tex = (

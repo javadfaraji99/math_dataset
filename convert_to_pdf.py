@@ -17,7 +17,7 @@ def compile_tex_file(tex_files, source_folder, output_folder, log):
                 check=True,
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
-                timeout=5  # timeout in seconds
+                timeout=10  # timeout in seconds
             )
 
             # if os.path.exists(pdf_path):
