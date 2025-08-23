@@ -2,24 +2,19 @@ import os
 import re
 
 def process_asy_blocks(text):
-    # This regex finds each asy block between \begin{asy} and \end{asy}
     pattern = re.compile(r'\\begin{asy}(.*?)\\end{asy}', re.DOTALL)
 
     def format_asy_block(match):
         content = match.group(1).strip()
 
-        # Replace "Circle" with "circle"
         content = content.replace("Circle", "circle")
 
-        # Split by semicolon and clean up lines
         lines = [line.strip() for line in content.split(";") if line.strip()]
-        lines = [line + ";" for line in lines]  # Add semicolon to each
+        lines = [line + ";" for line in lines]
 
-        # Add 'import graph;' at the top if not already there
         if not any("import graph" in line for line in lines):
             lines.insert(0, "import graph;")
 
-        # Join with newlines and add blank lines before and after block
         formatted_block = "\n\n\\begin{asy}\n" + "\n".join(lines) + "\n\\end{asy}\n\n"
         return formatted_block
 
@@ -33,11 +28,9 @@ def split_tex_file(input_file, output_folder):
     with open(input_file, 'r', encoding='utf-8') as file:
         content = file.read()
 
-    # Replace [asy] and [/asy] with proper LaTeX environments
-    content = content.replace("[asy]", "\\begin{asy}").replace("[/asy]", "\\end{asy}")
+    content = content.replace("[asy]", "\\begin{asy}").replace("[/asy]", "\\end{asy}").replace("Counting & Probability","Counting \\& Probability")
     content = process_asy_blocks(content)
 
-    # Pattern to find problem-solution pairs
     problem_solution_pattern = re.compile(
         r"(\\section\*{Problem}.*?)(\\section\*{Solution}.*?)(?=(\\section\*{Problem}|\\end\{document\}))",
         re.DOTALL
@@ -69,9 +62,7 @@ def split_tex_file(input_file, output_folder):
 
         # print(f"Generated: {output_file}")
 
-# Input and output paths
 input_tex_file = "math_dataset.tex"
 output_directory = "questions_tex_files"
 
-# Run
 split_tex_file(input_tex_file, output_directory)
