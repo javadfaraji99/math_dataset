@@ -12,8 +12,10 @@ def process_asy_blocks(text):
         lines = [line.strip() for line in content.split(";") if line.strip()]
         lines = [line + ";" for line in lines]
 
-        if not any("import graph" in line for line in lines):
-            lines.insert(0, "import graph;")
+        lines = [line for line in lines if ("import graph" or "import olympiad") not in line.strip()]
+
+        lines.insert(0, "import olympiad;")
+        lines.insert(0, "import graph;")
 
         formatted_block = "\n\n\\begin{asy}\n" + "\n".join(lines) + "\n\\end{asy}\n\n"
         return formatted_block
