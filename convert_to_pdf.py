@@ -5,6 +5,7 @@ import shutil
 import time
 from tqdm import tqdm
 import re
+import tempfile
 
 
 def natural_key(fname):
@@ -18,6 +19,38 @@ def indent_output(output: str) -> str:
     if not output:
         return ""
     return "\n".join("\t" + line for line in output.splitlines())
+
+
+def run_subprocess_with_logging(cmd, cwd=None):
+    """
+    Run subprocess and capture stderr without blocking.
+    Uses temporary file to avoid PIPE buffer issues.
+    stdout goes to devnull, no timeout applied.
+    """
+    with tempfile.NamedTemporaryFile(mode='w+', delete=False, suffix='.stderr') as stderr_file:
+        
+        try:
+            process = subprocess.Popen(
+                cmd,
+                cwd=cwd,
+                stdout=subprocess.DEVNULL,
+                stderr=stderr_file,
+                text=True
+            )
+            
+            return_code = process.wait()
+            
+            stderr_file.seek(0)
+            stderr_content = stderr_file.read()
+            
+            return return_code == 0, stderr_content
+            
+        finally:
+            try:
+                os.unlink(stderr_file.name)
+            except:
+                pass
+
 
 def compile_tex_file(thread_id, tex_files, source_folder, build_folder, pbar):
     thread_build_folder = os.path.join(build_folder, f"build_thread_{thread_id}")
@@ -35,13 +68,11 @@ def compile_tex_file(thread_id, tex_files, source_folder, build_folder, pbar):
 
         try:
             # --- First pdflatex run ---
-            try:
-                subprocess.run(
-                    ["pdflatex", "-interaction=nonstopmode", "-output-directory", thread_build_folder, tex_path],
-                    check=True, text=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE
-                )
-            except subprocess.CalledProcessError as e:
-                indented_output = indent_output(e.stderr or "")
+            cmd = ["pdflatex", "-interaction=nonstopmode", "-output-directory", thread_build_folder, tex_path]
+            success, stderr = run_subprocess_with_logging(cmd)
+            
+            if not success:
+                indented_output = indent_output(stderr or "")
                 error_log_local.append(f"[TEX ERROR] {tex_file}\n{indented_output}\n")
                 simple_log_local.append(f"{tex_file}\n")
                 pbar.update(1)
@@ -53,24 +84,19 @@ def compile_tex_file(thread_id, tex_files, source_folder, build_folder, pbar):
             asy_success = True
             if asy_files:
                 for f in asy_files:
-                    try:
-                        subprocess.run(
-                            ["asy", f],
-                            cwd=thread_build_folder,
-                            check=True,stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True
-                        )
-                    except subprocess.CalledProcessError as e:
-                        indented_output = indent_output(e.stderr or "")
+                    cmd = ["asy", f]
+                    success, stderr = run_subprocess_with_logging(cmd, cwd=thread_build_folder)
+                    
+                    if not success:
+                        indented_output = indent_output(stderr or "")
                         error_log_local.append(f"[ASY ERROR] {f}\n{indented_output}\n")
                         asy_success = False
                         break
 
-                # --- Second pdflatex run
+                # --- Second pdflatex run if asy was successful ---
                 if asy_success:
-                    subprocess.run(
-                        ["pdflatex", "-interaction=nonstopmode", "-output-directory", thread_build_folder, tex_path],
-                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
-                    )
+                    cmd = ["pdflatex", "-interaction=nonstopmode", "-output-directory", thread_build_folder, tex_path]
+                    success, stderr = run_subprocess_with_logging(cmd)
                 else:
                     simple_log_local.append(f"{tex_file}\n")
                     pbar.update(1)
@@ -98,6 +124,7 @@ def compile_tex_file(thread_id, tex_files, source_folder, build_folder, pbar):
 
     return produced_main_pdfs, produced_asy_pdfs, simple_log_local, error_log_local, asy_log_local
 
+
 def compile_tex_to_pdf(source_folder, compiled_pdf_folder, asy_pdf_folder, build_folder,
                        log_file, error_details_log, asy_log_file, execution_time_log,
                        num_threads=8):
@@ -107,7 +134,7 @@ def compile_tex_to_pdf(source_folder, compiled_pdf_folder, asy_pdf_folder, build
     os.makedirs(build_folder, exist_ok=True)
 
     tex_files = [f for f in os.listdir(source_folder) if f.endswith('.tex')]
-    tex_files.sort(key=natural_key) 
+    tex_files.sort(key=natural_key)
 
     tex_groups = [[] for _ in range(num_threads)]
     for i, tex_file in enumerate(tex_files):
@@ -119,7 +146,7 @@ def compile_tex_to_pdf(source_folder, compiled_pdf_folder, asy_pdf_folder, build
     all_error_log = []
     all_asy_log = []
 
-    progress_log_lines = []  
+    progress_log_lines = []
 
     start_time = time.time()
 
@@ -145,7 +172,7 @@ def compile_tex_to_pdf(source_folder, compiled_pdf_folder, asy_pdf_folder, build
             all_asy_log.extend(asy_log_local)
 
             pbar.close()
-            progress_log_lines.append(str(pbar)) 
+            progress_log_lines.append(str(pbar))
 
     for pdf in all_main_pdfs:
         shutil.move(pdf, os.path.join(compiled_pdf_folder, os.path.basename(pdf)))

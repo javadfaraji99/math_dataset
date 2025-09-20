@@ -1,1124 +1,1391 @@
+[ASY ERROR] question_52-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_52-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_52-1.asy: 30.48: use of variable 'NoZero' is ambiguous
 [TEX ERROR] question_132.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_3', 'questions_tex_files\\question_132.tex']' returned non-zero exit status 1.
+
 [ASY ERROR] question_356-1.asy
-Command '['asy', 'question_356-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_1340-1.asy
-Command '['asy', 'question_1340-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_356-1.asy: 78.1: syntax error: 
+	error: could not load module 'question_356-1.asy'
+[ASY ERROR] question_420-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_420-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_420-1.asy: 30.48: use of variable 'NoZero' is ambiguous
 [ASY ERROR] question_1380-1.asy
-Command '['asy', 'question_1380-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2556-1.asy
-Command '['asy', 'question_2556-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2612-1.asy
-Command '['asy', 'question_2612-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2620-1.asy
-Command '['asy', 'question_2620-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2636-1.asy
-Command '['asy', 'question_2636-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2636-2.asy
-Command '['asy', 'question_2636-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2660-1.asy
-Command '['asy', 'question_2660-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_1380-1.asy: 85.1: syntax error: 
+	error: could not load module 'question_1380-1.asy'
+[ASY ERROR] question_1532-1.asy
+	xaxis(-3,4,Ticks(f, 2.0));
+	                ^
+	question_1532-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_1588-1.asy
+	xaxis(-2,2,Ticks(f, 1.0));
+	                ^
+	question_1588-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [ASY ERROR] question_2676-1.asy
-Command '['asy', 'question_2676-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2676-2.asy
-Command '['asy', 'question_2676-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2692-1.asy
-Command '['asy', 'question_2692-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2700-1.asy
-Command '['asy', 'question_2700-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2708-1.asy
-Command '['asy', 'question_2708-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2708-2.asy
-Command '['asy', 'question_2708-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2908-1.asy
-Command '['asy', 'question_2908-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2932-1.asy
-Command '['asy', 'question_2932-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2948-1.asy
-Command '['asy', 'question_2948-1.asy']' returned non-zero exit status 1.
+	  _shipout(prefix,f,currentpatterns,format,wait,view,t);
+	          ^
+	C:\Program Files\Asymptote/plain_shipout.asy: 117.11: runtime: Command exited abnormally: pdflatex \nonstopmode\input question_2676-1_.tex 
 [ASY ERROR] question_2964-1.asy
-Command '['asy', 'question_2964-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_2964-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_2980-1.asy
-Command '['asy', 'question_2980-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_2980-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_2988-1.asy
-Command '['asy', 'question_2988-1.asy']' returned non-zero exit status 1.
+	/* arbitrary */ pointpen = black;
+	                ^
+	question_2988-1.asy: 14.17: no matching variable 'pointpen'
 [ASY ERROR] question_3004-1.asy
-Command '['asy', 'question_3004-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_3004-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_3012-1.asy
-Command '['asy', 'question_3012-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3036-1.asy
-Command '['asy', 'question_3036-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_3012-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_3100-1.asy
-Command '['asy', 'question_3100-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3100-2.asy
-Command '['asy', 'question_3100-2.asy']' returned non-zero exit status 1.
+	MP("P",(1,0),E);
+	^
+	question_3100-1.asy: 17.1: no matching variable 'MP'
 [ASY ERROR] question_3108-1.asy
-Command '['asy', 'question_3108-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3108-2.asy
-Command '['asy', 'question_3108-2.asy']' returned non-zero exit status 1.
+	MP("A",(0,0),W);
+	^
+	question_3108-1.asy: 22.1: no matching variable 'MP'
 [ASY ERROR] question_3132-1.asy
-Command '['asy', 'question_3132-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3196-1.asy
-Command '['asy', 'question_3196-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3244-1.asy
-Command '['asy', 'question_3244-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3284-1.asy
-Command '['asy', 'question_3284-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3340-1.asy
-Command '['asy', 'question_3340-1.asy']' returned non-zero exit status 1.
+	MP("A", (0,0), W);
+	^
+	question_3132-1.asy: 19.1: no matching variable 'MP'
 [TEX ERROR] question_4996.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_3', 'questions_tex_files\\question_4996.tex']' returned non-zero exit status 1.
+
 [ASY ERROR] question_6764-1.asy
-Command '['asy', 'question_6764-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6924-1.asy
-Command '['asy', 'question_6924-1.asy']' returned non-zero exit status 1.
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9
 [ASY ERROR] question_6996-1.asy
-Command '['asy', 'question_6996-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7076-1.asy
-Command '['asy', 'question_7076-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_7756-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_7756-1.asy: 38.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_7756-1.asy: 38.48: use of variable 'NoZero' is ambiguous
 [ASY ERROR] question_7876-1.asy
-Command '['asy', 'question_7876-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_7876-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_7876-1.asy'
 [ASY ERROR] question_9060-1.asy
-Command '['asy', 'question_9060-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9164-1.asy
-Command '['asy', 'question_9164-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9172-1.asy
-Command '['asy', 'question_9172-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9180-1.asy
-Command '['asy', 'question_9180-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9212-1.asy
-Command '['asy', 'question_9212-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9260-1.asy
-Command '['asy', 'question_9260-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9268-1.asy
-Command '['asy', 'question_9268-1.asy']' returned non-zero exit status 1.
+	dot(MP("A", (1,2), NW));
+	    ^
+	question_9060-1.asy: 20.5: no matching variable 'MP'
 [ASY ERROR] question_9324-1.asy
-Command '['asy', 'question_9324-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9332-1.asy
-Command '['asy', 'question_9332-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9340-1.asy
-Command '['asy', 'question_9340-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9356-1.asy
-Command '['asy', 'question_9356-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9364-1.asy
-Command '['asy', 'question_9364-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9364-2.asy
-Command '['asy', 'question_9364-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9460-1.asy
-Command '['asy', 'question_9460-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9476-1.asy
-Command '['asy', 'question_9476-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9476-2.asy
-Command '['asy', 'question_9476-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9508-1.asy
-Command '['asy', 'question_9508-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9532-1.asy
-Command '['asy', 'question_9532-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9532-2.asy
-Command '['asy', 'question_9532-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9620-1.asy
-Command '['asy', 'question_9620-1.asy']' returned non-zero exit status 1.
+	MarkAngle((12,0),(0,0),(6,10),1,black+linewidth(1));
+	^
+	question_9324-1.asy: 14.1: no matching variable 'MarkAngle'
+[ASY ERROR] question_9468-1.asy
+	xaxis(-2,10,Ticks(" ",1.0,begin=false,end=false,NoZero),Arrows(4));
+	                 ^
+	question_9468-1.asy: 20.18: call of function 'Ticks(string, real, bool begin, bool end, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(-2,10,Ticks(" ",1.0,begin=false,end=false,NoZero),Arrows(4));
+	                                                ^
+	question_9468-1.asy: 20.49: use of variable 'NoZero' is ambiguous
 [ASY ERROR] question_9628-1.asy
-Command '['asy', 'question_9628-1.asy']' returned non-zero exit status 1.
+	xaxis(-2,5,Ticks(" ",1.0,begin=false,end=false,NoZero,Size=3),Arrows(4));
+	                ^
+	question_9628-1.asy: 15.17: call of function 'Ticks(string, real, bool begin, bool end, <overloaded>, int Size)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(-2,5,Ticks(" ",1.0,begin=false,end=false,NoZero,Size=3),Arrows(4));
+	                                               ^
+	question_9628-1.asy: 15.48: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_10500-1.asy
+	draw(shift(0,0,-1/2)*scale(s,s,3/2)*unitcone,rgb(.6,.6,1));
+	          ^
+	question_10500-1.asy: 15.11: no matching function 'shift(int, int, real)'
+	draw(shift(0,0,-1/2)*scale(s,s,3/2)*unitcone,rgb(.6,.6,1));
+	                                    ^
+	question_10500-1.asy: 15.37: no matching variable 'unitcone'
 [ASY ERROR] question_12308-1.asy
-Command '['asy', 'question_12308-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12484-1.asy
-Command '['asy', 'question_12484-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_119-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_119-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_119-1.asy: 30.48: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_639-1.asy
+	xaxis(-3,3,Ticks(f, 1.0));
+	                ^
+	question_639-1.asy: 16.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [ASY ERROR] question_847-1.asy
-Command '['asy', 'question_847-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_1431-1.asy
-Command '['asy', 'question_1431-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_847-1.asy: 85.1: syntax error: 
+	error: could not load module 'question_847-1.asy'
+[ASY ERROR] question_1663-1.asy
+	xaxis(-9,4,Ticks(f, 2.0));
+	                ^
+	question_1663-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [TEX ERROR] question_2143.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_6', 'questions_tex_files\\question_2143.tex']' returned non-zero exit status 1.
-[ASY ERROR] question_2631-1.asy
-Command '['asy', 'question_2631-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2703-1.asy
-Command '['asy', 'question_2703-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2711-1.asy
-Command '['asy', 'question_2711-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2719-1.asy
-Command '['asy', 'question_2719-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2751-1.asy
-Command '['asy', 'question_2751-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2791-1.asy
-Command '['asy', 'question_2791-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2807-1.asy
-Command '['asy', 'question_2807-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2815-1.asy
-Command '['asy', 'question_2815-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2847-1.asy
-Command '['asy', 'question_2847-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2855-2.asy
-Command '['asy', 'question_2855-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2871-2.asy
-Command '['asy', 'question_2871-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2895-1.asy
-Command '['asy', 'question_2895-1.asy']' returned non-zero exit status 1.
+
+[ASY ERROR] question_2743-1.asy
+	
+	^
+	question_2743-1.asy: 31.1: unexpected end of input
+	: 
+	error: could not load module 'question_2743-1.asy'
 [ASY ERROR] question_2919-1.asy
-Command '['asy', 'question_2919-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2919-2.asy
-Command '['asy', 'question_2919-2.asy']' returned non-zero exit status 1.
+	pathpen = black+linewidth(0.65);
+	^
+	question_2919-1.asy: 15.1: no matching variable 'pathpen'
 [ASY ERROR] question_2927-1.asy
-Command '['asy', 'question_2927-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_2927-1.asy: 14.1: no matching variable 'pointpen'
 [ASY ERROR] question_2951-1.asy
-Command '['asy', 'question_2951-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2959-1.asy
-Command '['asy', 'question_2959-1.asy']' returned non-zero exit status 1.
+	pathpen = black + linewidth(0.7);
+	^
+	question_2951-1.asy: 14.1: no matching variable 'pathpen'
 [ASY ERROR] question_2967-1.asy
-Command '['asy', 'question_2967-1.asy']' returned non-zero exit status 1.
+	pathpen = linewidth(0.7);
+	^
+	question_2967-1.asy: 13.1: no matching variable 'pathpen'
 [ASY ERROR] question_3007-1.asy
-Command '['asy', 'question_3007-1.asy']' returned non-zero exit status 1.
+	pointpen=black;
+	^
+	question_3007-1.asy: 14.1: no matching variable 'pointpen'
 [ASY ERROR] question_3023-1.asy
-Command '['asy', 'question_3023-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3023-2.asy
-Command '['asy', 'question_3023-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3023-3.asy
-Command '['asy', 'question_3023-3.asy']' returned non-zero exit status 1.
+	error: could not load module 'cse5'
 [ASY ERROR] question_3079-1.asy
-Command '['asy', 'question_3079-1.asy']' returned non-zero exit status 1.
+	pair C = IP(TriangleOneMid -- TriangleOneDown, B--D);
+	         ^
+	question_3079-1.asy: 21.10: no matching variable 'IP'
 [ASY ERROR] question_3103-1.asy
-Command '['asy', 'question_3103-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3103-2.asy
-Command '['asy', 'question_3103-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3159-1.asy
-Command '['asy', 'question_3159-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3239-1.asy
-Command '['asy', 'question_3239-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3319-1.asy
-Command '['asy', 'question_3319-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3383-2.asy
-Command '['asy', 'question_3383-2.asy']' returned non-zero exit status 3221225477.
-[ASY ERROR] question_4031-1.asy
-Command '['asy', 'question_4031-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'cse5'
+[ASY ERROR] question_3335-1.asy
+	xaxis(Ticks(" ",1.0,begin=false,end=false,NoZero,Size=3),Arrows(4),above=true);
+	           ^
+	question_3335-1.asy: 23.12: call of function 'Ticks(string, real, bool begin, bool end, <overloaded>, int Size)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(Ticks(" ",1.0,begin=false,end=false,NoZero,Size=3),Arrows(4),above=true);
+	                                          ^
+	question_3335-1.asy: 23.43: use of variable 'NoZero' is ambiguous
 [TEX ERROR] question_4135.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_6', 'questions_tex_files\\question_4135.tex']' returned non-zero exit status 1.
+
 [TEX ERROR] question_5271.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_6', 'questions_tex_files\\question_5271.tex']' returned non-zero exit status 1.
-[ASY ERROR] question_6335-1.asy
-Command '['asy', 'question_6335-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6831-1.asy
-Command '['asy', 'question_6831-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6943-1.asy
-Command '['asy', 'question_6943-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6959-1.asy
-Command '['asy', 'question_6959-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7023-1.asy
-Command '['asy', 'question_7023-1.asy']' returned non-zero exit status 1.
+
+[ASY ERROR] question_7551-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=2.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_7551-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=2.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_7551-1.asy: 30.48: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_7607-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_7607-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_7607-1.asy: 30.48: use of variable 'NoZero' is ambiguous
 [ASY ERROR] question_7639-1.asy
-Command '['asy', 'question_7639-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_8039-1.asy
-Command '['asy', 'question_8039-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_8823-1.asy
-Command '['asy', 'question_8823-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9063-1.asy
-Command '['asy', 'question_9063-1.asy']' returned non-zero exit status 1.
-[TEX ERROR] question_9167.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_6', 'questions_tex_files\\question_9167.tex']' returned non-zero exit status 1.
-[ASY ERROR] question_9215-1.asy
-Command '['asy', 'question_9215-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9215-2.asy
-Command '['asy', 'question_9215-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9239-1.asy
-Command '['asy', 'question_9239-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9239-2.asy
-Command '['asy', 'question_9239-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9247-1.asy
-Command '['asy', 'question_9247-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9247-2.asy
-Command '['asy', 'question_9247-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9511-2.asy
-Command '['asy', 'question_9511-2.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_8039-1.asy: 85.1: syntax error: 
+	error: could not load module 'question_8039-1.asy'
+[ASY ERROR] question_8215-1.asy
+	xaxis(-5,9);
+	     ^
+	question_8215-1.asy: 14.6: call of function 'xaxis(int, int)' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_8415-1.asy
+	xaxis(-4,4,Ticks(f, 2.0));
+	                ^
+	question_8415-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_8431-1.asy
+	xaxis(-7,1,Ticks(f, 2.0));
+	                ^
+	question_8431-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_9263-1.asy
+	xaxis("$x$",0,12,EndArrow);
+	     ^
+	question_9263-1.asy: 21.6: call of function 'xaxis(string, int, int, <overloaded>)' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+	xaxis("$x$",0,12,EndArrow);
+	                 ^
+	question_9263-1.asy: 21.18: use of variable 'EndArrow' is ambiguous
 [ASY ERROR] question_9551-1.asy
-Command '['asy', 'question_9551-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9567-1.asy
-Command '['asy', 'question_9567-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9607-2.asy
-Command '['asy', 'question_9607-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9631-1.asy
-Command '['asy', 'question_9631-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_10215-1.asy
-Command '['asy', 'question_10215-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11263-1.asy
-Command '['asy', 'question_11263-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11647-1.asy
-Command '['asy', 'question_11647-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11647-2.asy
-Command '['asy', 'question_11647-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11679-1.asy
-Command '['asy', 'question_11679-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12031-1.asy
-Command '['asy', 'question_12031-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'cse5'
 [ASY ERROR] question_12183-1.asy
-Command '['asy', 'question_12183-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12295-1.asy
-Command '['asy', 'question_12295-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_12263-1.asy
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9
 [ASY ERROR] question_12407-1.asy
-Command '['asy', 'question_12407-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12407-2.asy
-Command '['asy', 'question_12407-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12439-1.asy
-Command '['asy', 'question_12439-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_445-1.asy
+	yaxis("$y$",ymin,ymax,Ticks(laxis,Step=2.0,Size=2),Arrows(6),above=true);
+	                           ^
+	question_445-1.asy: 22.28: call of function 'Ticks(Label, real Step, int Size)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	: warning [unbounded]: y scaling in picture unbounded
 [ASY ERROR] question_485-1.asy
-Command '['asy', 'question_485-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_485-1.asy: 85.1: syntax error: 
+	error: could not load module 'question_485-1.asy'
+[ASY ERROR] question_613-1.asy
+	xaxis(-5,5,Ticks(f, 1.0));
+	                ^
+	question_613-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_781-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_781-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_781-1.asy: 30.48: use of variable 'NoZero' is ambiguous
 [ASY ERROR] question_1173-1.asy
-Command '['asy', 'question_1173-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2533-1.asy
-Command '['asy', 'question_2533-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2597-1.asy
-Command '['asy', 'question_2597-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2637-1.asy
-Command '['asy', 'question_2637-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2669-1.asy
-Command '['asy', 'question_2669-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2701-1.asy
-Command '['asy', 'question_2701-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2725-1.asy
-Command '['asy', 'question_2725-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2725-2.asy
-Command '['asy', 'question_2725-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2829-1.asy
-Command '['asy', 'question_2829-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2829-2.asy
-Command '['asy', 'question_2829-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2845-1.asy
-Command '['asy', 'question_2845-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2853-2.asy
-Command '['asy', 'question_2853-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2893-1.asy
-Command '['asy', 'question_2893-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2901-1.asy
-Command '['asy', 'question_2901-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_1173-1.asy: 85.1: syntax error: 
+	error: could not load module 'question_1173-1.asy'
+[ASY ERROR] question_1357-1.asy
+	xaxis(xmax=7,Ticks(" ",1.0,begin=false,end=false,NoZero,Size=3),Arrows(4));
+	                  ^
+	question_1357-1.asy: 16.19: call of function 'Ticks(string, real, bool begin, bool end, <overloaded>, int Size)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(xmax=7,Ticks(" ",1.0,begin=false,end=false,NoZero,Size=3),Arrows(4));
+	                                                 ^
+	question_1357-1.asy: 16.50: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_1365-1.asy
+	xaxis(-3,7);
+	     ^
+	question_1365-1.asy: 13.6: call of function 'xaxis(int, int)' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_1693-1.asy
+	xaxis(-4.52,9.44,Ticks(laxis,Step=2.0,Size=2,NoZero),Arrows(6),above=true);
+	                      ^
+	question_1693-1.asy: 24.23: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(-4.52,9.44,Ticks(laxis,Step=2.0,Size=2,NoZero),Arrows(6),above=true);
+	                                             ^
+	question_1693-1.asy: 24.46: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_2653-2.asy
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9
+[ASY ERROR] question_2661-1.asy
+	xaxis(Label("$x$"),-8,8,EndArrow(size=5));
+	     ^
+	question_2661-1.asy: 17.6: call of function 'xaxis(Label, int, int, bool(picture, path, pen, marginT(path, pen)))' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_2677-1.asy
+	xaxis(-2,9,Arrows(4));
+	     ^
+	question_2677-1.asy: 20.6: call of function 'xaxis(int, int, bool(picture, path, pen, marginT(path, pen)))' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_2861-1.asy
+	xaxis(Arrows(4));
+	     ^
+	question_2861-1.asy: 20.6: call of function 'xaxis(bool(picture, path, pen, marginT(path, pen)))' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
 [ASY ERROR] question_2957-2.asy
-Command '['asy', 'question_2957-2.asy']' returned non-zero exit status 1.
+	pointpen=black;
+	^
+	question_2957-2.asy: 14.1: no matching variable 'pointpen'
 [ASY ERROR] question_2973-1.asy
-Command '['asy', 'question_2973-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3005-1.asy
-Command '['asy', 'question_3005-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_2973-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_3005-2.asy
-Command '['asy', 'question_3005-2.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_3005-2.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_3013-1.asy
-Command '['asy', 'question_3013-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_3013-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_3037-1.asy
-Command '['asy', 'question_3037-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3037-2.asy
-Command '['asy', 'question_3037-2.asy']' returned non-zero exit status 1.
+	xaxis(0, max, Ticks(f, 6, 1));
+	         ^
+	question_3037-1.asy: 30.10: use of variable 'max' is ambiguous
+	xaxis(0, max, Ticks(f, 6, 1));
+	                   ^
+	question_3037-1.asy: 30.20: call of function 'Ticks(Label, int, int)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [TEX ERROR] question_3053.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_4', 'questions_tex_files\\question_3053.tex']' returned non-zero exit status 1.
-[ASY ERROR] question_3173-1.asy
-Command '['asy', 'question_3173-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3261-1.asy
-Command '['asy', 'question_3261-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3277-1.asy
-Command '['asy', 'question_3277-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3285-1.asy
-Command '['asy', 'question_3285-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3293-2.asy
-Command '['asy', 'question_3293-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3325-2.asy
-Command '['asy', 'question_3325-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3365-1.asy
-Command '['asy', 'question_3365-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3861-1.asy
-Command '['asy', 'question_3861-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3861-2.asy
-Command '['asy', 'question_3861-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3861-3.asy
-Command '['asy', 'question_3861-3.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3861-4.asy
-Command '['asy', 'question_3861-4.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_4005-1.asy
-Command '['asy', 'question_4005-1.asy']' returned non-zero exit status 1.
+
+[ASY ERROR] question_4141-1.asy
+	xaxis("$x$",xmin,xmax,defaultpen+black,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                            ^
+	question_4141-1.asy: 21.45: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("$x$",xmin,xmax,defaultpen+black,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                                                   ^
+	question_4141-1.asy: 21.68: use of variable 'NoZero' is ambiguous
 [ASY ERROR] question_5293-1.asy
-Command '['asy', 'question_5293-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_5813-1.asy
-Command '['asy', 'question_5813-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_5989-1.asy
-Command '['asy', 'question_5989-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6173-1.asy
-Command '['asy', 'question_6173-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6437-1.asy
-Command '['asy', 'question_6437-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6637-1.asy
-Command '['asy', 'question_6637-1.asy']' returned non-zero exit status 3221225477.
-[ASY ERROR] question_6709-1.asy
-Command '['asy', 'question_6709-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6709-2.asy
-Command '['asy', 'question_6709-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6757-2.asy
-Command '['asy', 'question_6757-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6789-1.asy
-Command '['asy', 'question_6789-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_5293-1.asy: 14.1: no matching variable 'pointpen'
+[ASY ERROR] question_6421-1.asy
+	Cannot execute pdflatex
+	Please put in a file config.asy: 
+	
+	import settings;
+	texpath="LOCATION";
+	
+	where LOCATION specifies the location of texpath.
+	
+	Alternatively, set the environment variable ASYMPTOTE_TEXPATH
+	or use the command line option -texpath="LOCATION". For further details, see
+	https://asymptote.sourceforge.io/doc/Configuring.html
+	https://asymptote.sourceforge.io/doc/Search-paths.html
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9
 [ASY ERROR] question_7029-1.asy
-Command '['asy', 'question_7029-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_7053-1.asy
-Command '['asy', 'question_7053-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7053-2.asy
-Command '['asy', 'question_7053-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7053-3.asy
-Command '['asy', 'question_7053-3.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_7285-1.asy
-Command '['asy', 'question_7285-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7285-2.asy
-Command '['asy', 'question_7285-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7285-3.asy
-Command '['asy', 'question_7285-3.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_7349-1.asy
-Command '['asy', 'question_7349-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7477-1.asy
-Command '['asy', 'question_7477-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_9077-1.asy
+	xaxis(xmin=-3,xmax=9,Ticks(" ",1.0, begin=false, end=false, NoZero, Size=3), Arrows(4), above=true);
+	                          ^
+	question_9077-1.asy: 23.27: call of function 'Ticks(string, real, bool begin, bool end, <overloaded>, int Size)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(xmin=-3,xmax=9,Ticks(" ",1.0, begin=false, end=false, NoZero, Size=3), Arrows(4), above=true);
+	                                                            ^
+	question_9077-1.asy: 23.61: use of variable 'NoZero' is ambiguous
 [ASY ERROR] question_9173-1.asy
-Command '['asy', 'question_9173-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9197-1.asy
-Command '['asy', 'question_9197-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9213-1.asy
-Command '['asy', 'question_9213-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9229-2.asy
-Command '['asy', 'question_9229-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9253-1.asy
-Command '['asy', 'question_9253-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9317-1.asy
-Command '['asy', 'question_9317-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9349-1.asy
-Command '['asy', 'question_9349-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9357-1.asy
-Command '['asy', 'question_9357-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9397-1.asy
-Command '['asy', 'question_9397-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9405-1.asy
-Command '['asy', 'question_9405-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9413-1.asy
-Command '['asy', 'question_9413-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9469-1.asy
-Command '['asy', 'question_9469-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9493-1.asy
-Command '['asy', 'question_9493-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9549-1.asy
-Command '['asy', 'question_9549-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9597-1.asy
-Command '['asy', 'question_9597-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9605-1.asy
-Command '['asy', 'question_9605-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9621-1.asy
-Command '['asy', 'question_9621-1.asy']' returned non-zero exit status 1.
+	pair r = IP(c--d, extend(a, q));
+	         ^
+	question_9173-1.asy: 33.10: no matching variable 'IP'
+[ASY ERROR] question_9205-2.asy
+	xaxis(0,4,Ticks(f, 1.0));
+	               ^
+	question_9205-2.asy: 15.16: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_9573-1.asy
+	xaxis(-2,6, Ticks(f,1.0));
+	                 ^
+	question_9573-1.asy: 16.18: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [TEX ERROR] question_9677.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_4', 'questions_tex_files\\question_9677.tex']' returned non-zero exit status 1.
+
+[ASY ERROR] question_10341-1.asy
+	xaxis("$x$",-8,14,EndArrow(3));
+	     ^
+	question_10341-1.asy: 23.6: call of function 'xaxis(string, int, int, bool(picture, path, pen, marginT(path, pen)))' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
 [ASY ERROR] question_10541-1.asy
-Command '['asy', 'question_10541-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11101-1.asy
-Command '['asy', 'question_11101-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11133-1.asy
-Command '['asy', 'question_11133-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11133-2.asy
-Command '['asy', 'question_11133-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11301-1.asy
-Command '['asy', 'question_11301-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11301-2.asy
-Command '['asy', 'question_11301-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11637-1.asy
-Command '['asy', 'question_11637-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12101-1.asy
-Command '['asy', 'question_12101-1.asy']' returned non-zero exit status 1.
+	i += 1/3)
+	        ^
+	question_10541-1.asy: 31.9: syntax error: 
+	error: could not load module 'question_10541-1.asy'
 [ASY ERROR] question_12173-1.asy
-Command '['asy', 'question_12173-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12173-2.asy
-Command '['asy', 'question_12173-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12173-3.asy
-Command '['asy', 'question_12173-3.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_12309-1.asy
-Command '['asy', 'question_12309-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12397-1.asy
-Command '['asy', 'question_12397-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_414-1.asy
-Command '['asy', 'question_414-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_414-2.asy
-Command '['asy', 'question_414-2.asy']' returned non-zero exit status 1.
-[TEX ERROR] question_1110.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_5', 'questions_tex_files\\question_1110.tex']' returned non-zero exit status 1.
-[TEX ERROR] question_1710.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_5', 'questions_tex_files\\question_1710.tex']' returned non-zero exit status 1.
-[ASY ERROR] question_1814-1.asy
-Command '['asy', 'question_1814-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2198-1.asy
-Command '['asy', 'question_2198-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2558-1.asy
-Command '['asy', 'question_2558-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2670-1.asy
-Command '['asy', 'question_2670-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2766-2.asy
-Command '['asy', 'question_2766-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2774-1.asy
-Command '['asy', 'question_2774-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2862-1.asy
-Command '['asy', 'question_2862-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2886-1.asy
-Command '['asy', 'question_2886-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2934-1.asy
-Command '['asy', 'question_2934-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2934-2.asy
-Command '['asy', 'question_2934-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2950-1.asy
-Command '['asy', 'question_2950-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2958-1.asy
-Command '['asy', 'question_2958-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2974-1.asy
-Command '['asy', 'question_2974-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2982-1.asy
-Command '['asy', 'question_2982-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2990-1.asy
-Command '['asy', 'question_2990-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3022-1.asy
-Command '['asy', 'question_3022-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3054-1.asy
-Command '['asy', 'question_3054-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3070-1.asy
-Command '['asy', 'question_3070-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3102-1.asy
-Command '['asy', 'question_3102-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3126-1.asy
-Command '['asy', 'question_3126-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3262-1.asy
-Command '['asy', 'question_3262-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3286-1.asy
-Command '['asy', 'question_3286-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3294-1.asy
-Command '['asy', 'question_3294-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_4006-1.asy
-Command '['asy', 'question_4006-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_4094-1.asy
-Command '['asy', 'question_4094-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_5870-1.asy
-Command '['asy', 'question_5870-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_5870-2.asy
-Command '['asy', 'question_5870-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6294-1.asy
-Command '['asy', 'question_6294-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6390-1.asy
-Command '['asy', 'question_6390-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6510-1.asy
-Command '['asy', 'question_6510-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6974-1.asy
-Command '['asy', 'question_6974-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6982-1.asy
-Command '['asy', 'question_6982-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7078-1.asy
-Command '['asy', 'question_7078-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7158-1.asy
-Command '['asy', 'question_7158-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7270-1.asy
-Command '['asy', 'question_7270-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7430-1.asy
-Command '['asy', 'question_7430-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7494-1.asy
-Command '['asy', 'question_7494-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9166-2.asy
-Command '['asy', 'question_9166-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9182-1.asy
-Command '['asy', 'question_9182-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9182-2.asy
-Command '['asy', 'question_9182-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9198-1.asy
-Command '['asy', 'question_9198-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9222-1.asy
-Command '['asy', 'question_9222-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9310-1.asy
-Command '['asy', 'question_9310-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9334-1.asy
-Command '['asy', 'question_9334-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9334-2.asy
-Command '['asy', 'question_9334-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9430-1.asy
-Command '['asy', 'question_9430-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9478-1.asy
-Command '['asy', 'question_9478-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9486-1.asy
-Command '['asy', 'question_9486-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9510-1.asy
-Command '['asy', 'question_9510-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9510-2.asy
-Command '['asy', 'question_9510-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9518-2.asy
-Command '['asy', 'question_9518-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9526-1.asy
-Command '['asy', 'question_9526-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9542-1.asy
-Command '['asy', 'question_9542-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9550-1.asy
-Command '['asy', 'question_9550-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9550-2.asy
-Command '['asy', 'question_9550-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9558-1.asy
-Command '['asy', 'question_9558-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9558-2.asy
-Command '['asy', 'question_9558-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9590-1.asy
-Command '['asy', 'question_9590-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9614-1.asy
-Command '['asy', 'question_9614-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9622-1.asy
-Command '['asy', 'question_9622-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9638-1.asy
-Command '['asy', 'question_9638-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11238-1.asy
-Command '['asy', 'question_11238-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11238-2.asy
-Command '['asy', 'question_11238-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11254-1.asy
-Command '['asy', 'question_11254-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11630-1.asy
-Command '['asy', 'question_11630-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11630-2.asy
-Command '['asy', 'question_11630-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11750-1.asy
-Command '['asy', 'question_11750-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11982-1.asy
-Command '['asy', 'question_11982-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11990-1.asy
-Command '['asy', 'question_11990-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12262-1.asy
-Command '['asy', 'question_12262-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12334-1.asy
-Command '['asy', 'question_12334-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12342-1.asy
-Command '['asy', 'question_12342-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12446-1.asy
-Command '['asy', 'question_12446-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_75-1.asy
-Command '['asy', 'question_75-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_75-2.asy
-Command '['asy', 'question_75-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_419-1.asy
-Command '['asy', 'question_419-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_75-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_75-1.asy'
 [ASY ERROR] question_435-1.asy
-Command '['asy', 'question_435-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_435-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_435-1.asy'
 [ASY ERROR] question_1051-1.asy
-Command '['asy', 'question_1051-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_1051-1.asy: 85.1: syntax error: 
+	error: could not load module 'question_1051-1.asy'
+[ASY ERROR] question_1307-1.asy
+	};
+	^
+	question_1307-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_1307-1.asy'
 [ASY ERROR] question_1323-1.asy
-Command '['asy', 'question_1323-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_1771-1.asy
-Command '['asy', 'question_1771-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_1771-2.asy
-Command '['asy', 'question_1771-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2523-1.asy
-Command '['asy', 'question_2523-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2683-1.asy
-Command '['asy', 'question_2683-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2699-1.asy
-Command '['asy', 'question_2699-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2699-2.asy
-Command '['asy', 'question_2699-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2763-1.asy
-Command '['asy', 'question_2763-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2859-1.asy
-Command '['asy', 'question_2859-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2875-1.asy
-Command '['asy', 'question_2875-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2875-2.asy
-Command '['asy', 'question_2875-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2883-1.asy
-Command '['asy', 'question_2883-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2907-2.asy
-Command '['asy', 'question_2907-2.asy']' returned non-zero exit status 3328.
+	};
+	^
+	question_1323-1.asy: 85.1: syntax error: 
+	error: could not load module 'question_1323-1.asy'
+[ASY ERROR] question_1675-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_1675-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_1675-1.asy: 30.48: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_1811-1.asy
+	xaxis(-2,13,Ticks(OmitFormat(-1),1.0,begin=false,end=false,beginlabel=false,endlabel=false),Arrows(4));
+	                 ^
+	question_1811-1.asy: 15.18: call of function 'Ticks(string(real), real, bool begin, bool end, bool beginlabel, bool endlabel)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_2563-1.asy
+	Cannot execute pdflatex
+	Please put in a file config.asy: 
+	
+	import settings;
+	texpath="LOCATION";
+	
+	where LOCATION specifies the location of texpath.
+	
+	Alternatively, set the environment variable ASYMPTOTE_TEXPATH
+	or use the command line option -texpath="LOCATION". For further details, see
+	https://asymptote.sourceforge.io/doc/Configuring.html
+	https://asymptote.sourceforge.io/doc/Search-paths.html
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9
+[ASY ERROR] question_2891-1.asy
+	xaxis(0,4,Ticks(f, 1.0));
+	               ^
+	question_2891-1.asy: 15.16: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [ASY ERROR] question_2923-1.asy
-Command '['asy', 'question_2923-1.asy']' returned non-zero exit status 1.
+	pathpen=black;
+	^
+	question_2923-1.asy: 14.1: no matching variable 'pathpen'
 [ASY ERROR] question_2931-1.asy
-Command '['asy', 'question_2931-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2931-2.asy
-Command '['asy', 'question_2931-2.asy']' returned non-zero exit status 1.
+	pointpen=black;
+	^
+	question_2931-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_2947-1.asy
-Command '['asy', 'question_2947-1.asy']' returned non-zero exit status 1.
+	} pathpen = linewidth(1);
+	  ^
+	question_2947-1.asy: 15.3: no matching variable 'pathpen'
 [ASY ERROR] question_2971-1.asy
-Command '['asy', 'question_2971-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_2971-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_2979-1.asy
-Command '['asy', 'question_2979-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_2979-1.asy: 14.1: no matching variable 'pointpen'
 [ASY ERROR] question_2987-1.asy
-Command '['asy', 'question_2987-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2987-2.asy
-Command '['asy', 'question_2987-2.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_2987-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_3003-1.asy
-Command '['asy', 'question_3003-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_3003-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_3011-1.asy
-Command '['asy', 'question_3011-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3027-1.asy
-Command '['asy', 'question_3027-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_3011-1.asy: 14.1: no matching variable 'pointpen'
 [TEX ERROR] question_3059.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_2', 'questions_tex_files\\question_3059.tex']' returned non-zero exit status 1.
-[ASY ERROR] question_3067-1.asy
-Command '['asy', 'question_3067-1.asy']' returned non-zero exit status 1.
+
 [ASY ERROR] question_3099-1.asy
-Command '['asy', 'question_3099-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3099-2.asy
-Command '['asy', 'question_3099-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3163-1.asy
-Command '['asy', 'question_3163-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3163-2.asy
-Command '['asy', 'question_3163-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3339-1.asy
-Command '['asy', 'question_3339-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3363-2.asy
-Command '['asy', 'question_3363-2.asy']' returned non-zero exit status 1.
+	MP("A",(0,0),SW);
+	^
+	question_3099-1.asy: 15.1: no matching variable 'MP'
 [ASY ERROR] question_3907-1.asy
-Command '['asy', 'question_3907-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_5635-1.asy
-Command '['asy', 'question_5635-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_5867-1.asy
-Command '['asy', 'question_5867-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_5875-1.asy
-Command '['asy', 'question_5875-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6099-1.asy
-Command '['asy', 'question_6099-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6339-1.asy
-Command '['asy', 'question_6339-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6339-2.asy
-Command '['asy', 'question_6339-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6691-1.asy
-Command '['asy', 'question_6691-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6867-1.asy
-Command '['asy', 'question_6867-1.asy']' returned non-zero exit status 3221225477.
+	++i)
+	   ^
+	question_3907-1.asy: 31.4: syntax error: 
+	error: could not load module 'question_3907-1.asy'
+[ASY ERROR] question_6379-1.asy
+	xaxis(xmin=0, xmax=100, above=true);
+	     ^
+	question_6379-1.asy: 34.6: call of function 'xaxis(int xmin, int xmax, bool above)' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_6787-1.asy
+	xaxis(-1.5,1.5,Ticks(f, 1.0));
+	                    ^
+	question_6787-1.asy: 17.21: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [ASY ERROR] question_6971-1.asy
-Command '['asy', 'question_6971-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_7211-1.asy
-Command '['asy', 'question_7211-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7227-2.asy
-Command '['asy', 'question_7227-2.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_7363-1.asy
-Command '['asy', 'question_7363-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7395-1.asy
-Command '['asy', 'question_7395-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_7411-1.asy
-Command '['asy', 'question_7411-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_7443-1.asy
-Command '['asy', 'question_7443-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_8907-1.asy
-Command '['asy', 'question_8907-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9163-1.asy
-Command '['asy', 'question_9163-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9171-2.asy
-Command '['asy', 'question_9171-2.asy']' returned non-zero exit status 3221225477.
-[ASY ERROR] question_9251-1.asy
-Command '['asy', 'question_9251-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9395-1.asy
-Command '['asy', 'question_9395-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9419-1.asy
-Command '['asy', 'question_9419-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9435-2.asy
-Command '['asy', 'question_9435-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9475-1.asy
-Command '['asy', 'question_9475-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9539-1.asy
-Command '['asy', 'question_9539-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9619-1.asy
-Command '['asy', 'question_9619-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9899-1.asy
-Command '['asy', 'question_9899-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11491-1.asy
-Command '['asy', 'question_11491-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11851-1.asy
-Command '['asy', 'question_11851-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_7651-1.asy
+	xaxis(xmin,xmax,defaultpen+black,Ticks(laxis,Step=2.0,Size=2,NoZero),Arrows(6),above=true);
+	                                      ^
+	question_7651-1.asy: 24.39: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(xmin,xmax,defaultpen+black,Ticks(laxis,Step=2.0,Size=2,NoZero),Arrows(6),above=true);
+	                                                             ^
+	question_7651-1.asy: 24.62: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_8459-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_8459-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_8459-1.asy: 30.48: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_8539-1.asy
+	xaxis(0,6,Ticks(f, 2.0));
+	               ^
+	question_8539-1.asy: 15.16: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_8907-2.asy
+	xaxis(0,12, Ticks(f,2.0));
+	                 ^
+	question_8907-2.asy: 15.18: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_10195-1.asy
+	  _shipout(prefix,f,currentpatterns,format,wait,view,t);
+	          ^
+	C:\Program Files\Asymptote/plain_shipout.asy: 117.11: runtime: Command exited abnormally: C:\Program Files\gs\gs10.05.0\bin\gswin64c.exe -q -dNOPAUSE -dBATCH -P -dSAFER -dALLOWPSTRANSPARENCY -sDEVICE=pdfwrite -dEPSCrop -dSubsetFonts=true -dEmbedAllFonts=true -dMaxSubsetPct=100 -dEncodeColorImages=true -dEncodeGrayImages=true -dCompatibilityLevel=1.5 -dTransferFunctionInfo=/Apply -dAutoRotatePages=/None -g612x792 -dDEVICEWIDTHPOINTS=323.107 -dDEVICEHEIGHTPOINTS=213.098 -sOutputFile=question_10195-1_0.pdf -c .setsafe -f question_10195-1_0.eps 
 [ASY ERROR] question_12267-1.asy
-Command '['asy', 'question_12267-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12379-1.asy
-Command '['asy', 'question_12379-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12419-1.asy
-Command '['asy', 'question_12419-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12419-2.asy
-Command '['asy', 'question_12419-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12443-1.asy
-Command '['asy', 'question_12443-1.asy']' returned non-zero exit status 3221225477.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_346-1.asy
+	xaxis(-6,3,Ticks(f, 1.0, Size=1));
+	                ^
+	question_346-1.asy: 16.17: call of function 'Ticks(Label, real, int Size)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_1306-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_1306-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_1306-1.asy: 30.48: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_1314-1.asy
+	xaxis(Arrows(4));
+	     ^
+	question_1314-1.asy: 20.6: call of function 'xaxis(bool(picture, path, pen, marginT(path, pen)))' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_1410-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_1410-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_1410-1.asy: 30.48: use of variable 'NoZero' is ambiguous
 [ASY ERROR] question_1514-1.asy
-Command '['asy', 'question_1514-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2298-1.asy
-Command '['asy', 'question_2298-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2546-1.asy
-Command '['asy', 'question_2546-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2586-1.asy
-Command '['asy', 'question_2586-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2610-1.asy
-Command '['asy', 'question_2610-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_1514-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_1514-1.asy'
 [ASY ERROR] question_2618-1.asy
-Command '['asy', 'question_2618-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2682-1.asy
-Command '['asy', 'question_2682-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2690-1.asy
-Command '['asy', 'question_2690-1.asy']' returned non-zero exit status 1.
+	  _shipout(prefix,f,currentpatterns,format,wait,view,t);
+	          ^
+	C:\Program Files\Asymptote/plain_shipout.asy: 117.11: runtime: Command exited abnormally: pdflatex \nonstopmode\input question_2618-1_.tex 
 [ASY ERROR] question_2714-1.asy
-Command '['asy', 'question_2714-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2738-1.asy
-Command '['asy', 'question_2738-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2746-1.asy
-Command '['asy', 'question_2746-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2754-1.asy
-Command '['asy', 'question_2754-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2754-2.asy
-Command '['asy', 'question_2754-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2786-2.asy
-Command '['asy', 'question_2786-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2810-1.asy
-Command '['asy', 'question_2810-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2858-1.asy
-Command '['asy', 'question_2858-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2866-1.asy
-Command '['asy', 'question_2866-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2890-1.asy
-Command '['asy', 'question_2890-1.asy']' returned non-zero exit status 1.
+	pair r = IP(c--d, extend(a, q));
+	         ^
+	question_2714-1.asy: 33.10: no matching variable 'IP'
 [ASY ERROR] question_2930-1.asy
-Command '['asy', 'question_2930-1.asy']' returned non-zero exit status 1.
+	pathpen = black;
+	^
+	question_2930-1.asy: 14.1: no matching variable 'pathpen'
 [ASY ERROR] question_2938-1.asy
-Command '['asy', 'question_2938-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2954-1.asy
-Command '['asy', 'question_2954-1.asy']' returned non-zero exit status 3221225477.
-[ASY ERROR] question_2954-3.asy
-Command '['asy', 'question_2954-3.asy']' returned non-zero exit status 3221225477.
+	pointpen=black;
+	^
+	question_2938-1.asy: 15.1: no matching variable 'pointpen'
 [ASY ERROR] question_2962-1.asy
-Command '['asy', 'question_2962-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2962-2.asy
-Command '['asy', 'question_2962-2.asy']' returned non-zero exit status 1.
+	pair truck(pair P){ pair Q = IP(P--P+(7/10,24/10),(35/31,35/31)--(5,0));
+	                             ^
+	question_2962-1.asy: 13.30: no matching variable 'IP'
+	D(P--Q,EndArrow(5));
+	^
+	question_2962-1.asy: 14.1: no matching variable 'D'
+	D(CP(P,Q),linewidth(0.5));
+	  ^
+	question_2962-1.asy: 15.3: no matching variable 'CP'
 [ASY ERROR] question_2970-1.asy
-Command '['asy', 'question_2970-1.asy']' returned non-zero exit status 1.
+	pathpen = linewidth(0.7);
+	^
+	question_2970-1.asy: 14.1: no matching variable 'pathpen'
 [ASY ERROR] question_2978-1.asy
-Command '['asy', 'question_2978-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_2978-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_3026-1.asy
-Command '['asy', 'question_3026-1.asy']' returned non-zero exit status 1.
+	pathpen=black;
+	^
+	question_3026-1.asy: 14.1: no matching variable 'pathpen'
 [ASY ERROR] question_3050-1.asy
-Command '['asy', 'question_3050-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_3050-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_3106-1.asy
-Command '['asy', 'question_3106-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3114-1.asy
-Command '['asy', 'question_3114-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3346-1.asy
-Command '['asy', 'question_3346-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3354-1.asy
-Command '['asy', 'question_3354-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3362-2.asy
-Command '['asy', 'question_3362-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3370-1.asy
-Command '['asy', 'question_3370-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3426-1.asy
-Command '['asy', 'question_3426-1.asy']' returned non-zero exit status 1.
+	MP("C",(0,0),SW);
+	^
+	question_3106-1.asy: 16.1: no matching variable 'MP'
+[ASY ERROR] question_4146-1.asy
+	xaxis(-4.5,4.5,Arrows(4));
+	     ^
+	question_4146-1.asy: 24.6: call of function 'xaxis(real, real, bool(picture, path, pen, marginT(path, pen)))' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
 [TEX ERROR] question_4226.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_1', 'questions_tex_files\\question_4226.tex']' returned non-zero exit status 1.
+
 [TEX ERROR] question_5346.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_1', 'questions_tex_files\\question_5346.tex']' returned non-zero exit status 1.
-[ASY ERROR] question_7194-1.asy
-Command '['asy', 'question_7194-1.asy']' returned non-zero exit status 1.
+
+[ASY ERROR] question_6130-1.asy
+	xaxis(0,5,Ticks(1.0,NoZero));
+	               ^
+	question_6130-1.asy: 14.16: call of function 'Ticks(real, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(0,5,Ticks(1.0,NoZero));
+	                    ^
+	question_6130-1.asy: 14.21: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_6298-1.asy
+	xaxis(Bottom,0,60,RightTicks(" ",N=5,n=1,Size=2));
+	      ^
+	question_6298-1.asy: 45.7: use of variable 'Bottom' is ambiguous
+	xaxis(Bottom,0,60,RightTicks(" ",N=5,n=1,Size=2));
+	                            ^
+	question_6298-1.asy: 45.29: call of function 'RightTicks(string, int N, int n, int Size)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [ASY ERROR] question_7282-1.asy
-Command '['asy', 'question_7282-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7938-1.asy
-Command '['asy', 'question_7938-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_7714-1.asy
+	xaxis(-4,4,Ticks(f, 2.0));
+	                ^
+	question_7714-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_7898-1.asy
+	xaxis(a,b,Ticks(f, 2.0));
+	               ^
+	question_7898-1.asy: 17.16: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [ASY ERROR] question_7970-1.asy
-Command '['asy', 'question_7970-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_7970-1.asy: 85.1: syntax error: 
+	error: could not load module 'question_7970-1.asy'
 [ASY ERROR] question_8410-1.asy
-Command '['asy', 'question_8410-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_8482-1.asy
-Command '['asy', 'question_8482-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9162-1.asy
-Command '['asy', 'question_9162-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9202-1.asy
-Command '['asy', 'question_9202-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9242-1.asy
-Command '['asy', 'question_9242-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9362-1.asy
-Command '['asy', 'question_9362-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9362-2.asy
-Command '['asy', 'question_9362-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9410-1.asy
-Command '['asy', 'question_9410-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9522-1.asy
-Command '['asy', 'question_9522-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9538-1.asy
-Command '['asy', 'question_9538-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9546-1.asy
-Command '['asy', 'question_9546-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9906-1.asy
-Command '['asy', 'question_9906-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11994-1.asy
-Command '['asy', 'question_11994-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_8410-1.asy: 85.1: syntax error: 
+	error: could not load module 'question_8410-1.asy'
+[ASY ERROR] question_9378-1.asy
+	xaxis(-2,14,Arrows(4));
+	     ^
+	question_9378-1.asy: 20.6: call of function 'xaxis(int, int, bool(picture, path, pen, marginT(path, pen)))' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_9418-1.asy
+	xaxis(Ticks(" ",1.0,begin=false,end=false,NoZero,Size=3),Arrows(4));
+	           ^
+	question_9418-1.asy: 16.12: call of function 'Ticks(string, real, bool begin, bool end, <overloaded>, int Size)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(Ticks(" ",1.0,begin=false,end=false,NoZero,Size=3),Arrows(4));
+	                                          ^
+	question_9418-1.asy: 16.43: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_9474-1.asy
+	xaxis("$x$",-4,10);
+	     ^
+	question_9474-1.asy: 15.6: call of function 'xaxis(string, int, int)' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_10322-1.asy
+	      0 [main] asy 8750 fhandler_base::fork_fixup: /proc/registry64/HKEY_CURRENT_USER/Software/GPL Ghostscript - Win32 error 50, handle io_handle<0x0>
+	Cannot execute pdflatex
+	Please put in a file config.asy: 
+	
+	import settings;
+	texpath="LOCATION";
+	
+	where LOCATION specifies the location of texpath.
+	
+	Alternatively, set the environment variable ASYMPTOTE_TEXPATH
+	or use the command line option -texpath="LOCATION". For further details, see
+	https://asymptote.sourceforge.io/doc/Configuring.html
+	https://asymptote.sourceforge.io/doc/Search-paths.html
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9
+[ASY ERROR] question_12138-1.asy
+	  _shipout(prefix,f,currentpatterns,format,wait,view,t);
+	          ^
+	C:\Program Files\Asymptote/plain_shipout.asy: 117.11: runtime: Command exited abnormally: C:\Program Files\gs\gs10.05.0\bin\gswin64c.exe -q -dNOPAUSE -dBATCH -P -dSAFER -dALLOWPSTRANSPARENCY -sDEVICE=pdfwrite -dEPSCrop -dSubsetFonts=true -dEmbedAllFonts=true -dMaxSubsetPct=100 -dEncodeColorImages=true -dEncodeGrayImages=true -dCompatibilityLevel=1.5 -dTransferFunctionInfo=/Apply -dAutoRotatePages=/None -g612x792 -dDEVICEWIDTHPOINTS=171.37 -dDEVICEHEIGHTPOINTS=232.461 -sOutputFile=question_12138-1_0.pdf -c .setsafe -f question_12138-1_0.eps 
 [ASY ERROR] question_12170-1.asy
-Command '['asy', 'question_12170-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12306-1.asy
-Command '['asy', 'question_12306-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_414-1.asy
+	};
+	^
+	question_414-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_414-1.asy'
+[ASY ERROR] question_630-1.asy
+	};
+	^
+	question_630-1.asy: 78.1: syntax error: 
+	error: could not load module 'question_630-1.asy'
+[TEX ERROR] question_1110.tex
+
+[TEX ERROR] question_1710.tex
+
+[ASY ERROR] question_1814-1.asy
+	error: could not load module 'cse5'
+[ASY ERROR] question_2654-1.asy
+
+[ASY ERROR] question_2894-1.asy
+	xaxis(-2,10,Arrows(4));
+	     ^
+	question_2894-1.asy: 19.6: call of function 'xaxis(int, int, bool(picture, path, pen, marginT(path, pen)))' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_2934-1.asy
+	pointpen=black;
+	^
+	question_2934-1.asy: 13.1: no matching variable 'pointpen'
+[ASY ERROR] question_2950-1.asy
+	} // projection of point A onto line BC triple projectionofpointontoline(triple A, triple B, triple C) { return lineintersectplan(B, B - C, A, B - C);
+	^
+	question_2950-1.asy: 15.1: syntax error: 
+	error: could not load module 'question_2950-1.asy'
+[ASY ERROR] question_2958-1.asy
+	pathpen = black + linewidth(0.65);
+	^
+	question_2958-1.asy: 13.1: no matching variable 'pathpen'
+[ASY ERROR] question_2974-1.asy
+	/* -- arbitrary values, I couldn't find nice values for pqr please replace if possible -- */ pointpen = black;
+	                                                                                             ^
+	question_2974-1.asy: 14.94: no matching variable 'pointpen'
+[ASY ERROR] question_2982-1.asy
+	pathpen = linewidth(0.7);
+	^
+	question_2982-1.asy: 14.1: no matching variable 'pathpen'
+[ASY ERROR] question_2990-1.asy
+	pointpen = black;
+	^
+	question_2990-1.asy: 14.1: no matching variable 'pointpen'
+[ASY ERROR] question_3054-1.asy
+	pair A = MP("A",(-5sqrt(3),0)), B = MP("B",(0,5),N), C = MP("C",(5,0)), M = D(MP("M",0.5(B+C),NE)), D = MP("D",IP(L(A,incenter(A,B,C),0,2),B--C),N), H = MP("H",foot(A,B,C),N), N = MP("N",0.5(H+M),NE), P = MP("P",IP(A--D,L(N,N-(1,1),0,10)));
+	         ^
+	question_3054-1.asy: 14.10: no matching variable 'MP'
+	pair A = MP("A",(-5sqrt(3),0)), B = MP("B",(0,5),N), C = MP("C",(5,0)), M = D(MP("M",0.5(B+C),NE)), D = MP("D",IP(L(A,incenter(A,B,C),0,2),B--C),N), H = MP("H",foot(A,B,C),N), N = MP("N",0.5(H+M),NE), P = MP("P",IP(A--D,L(N,N-(1,1),0,10)));
+	                                    ^
+	question_3054-1.asy: 14.37: no matching variable 'MP'
+	pair A = MP("A",(-5sqrt(3),0)), B = MP("B",(0,5),N), C = MP("C",(5,0)), M = D(MP("M",0.5(B+C),NE)), D = MP("D",IP(L(A,incenter(A,B,C),0,2),B--C),N), H = MP("H",foot(A,B,C),N), N = MP("N",0.5(H+M),NE), P = MP("P",IP(A--D,L(N,N-(1,1),0,10)));
+	                                                         ^
+	question_3054-1.asy: 14.58: no matching variable 'MP'
+	pair A = MP("A",(-5sqrt(3),0)), B = MP("B",(0,5),N), C = MP("C",(5,0)), M = D(MP("M",0.5(B+C),NE)), D = MP("D",IP(L(A,incenter(A,B,C),0,2),B--C),N), H = MP("H",foot(A,B,C),N), N = MP("N",0.5(H+M),NE), P = MP("P",IP(A--D,L(N,N-(1,1),0,10)));
+	                                                                              ^
+	question_3054-1.asy: 14.79: no matching variable 'MP'
+	pair A = MP("A",(-5sqrt(3),0)), B = MP("B",(0,5),N), C = MP("C",(5,0)), M = D(MP("M",0.5(B+C),NE)), D = MP("D",IP(L(A,incenter(A,B,C),0,2),B--C),N), H = MP("H",foot(A,B,C),N), N = MP("N",0.5(H+M),NE), P = MP("P",IP(A--D,L(N,N-(1,1),0,10)));
+	                                                                                                                  ^
+	question_3054-1.asy: 14.115: no matching variable 'L'
+	pair A = MP("A",(-5sqrt(3),0)), B = MP("B",(0,5),N), C = MP("C",(5,0)), M = D(MP("M",0.5(B+C),NE)), D = MP("D",IP(L(A,incenter(A,B,C),0,2),B--C),N), H = MP("H",foot(A,B,C),N), N = MP("N",0.5(H+M),NE), P = MP("P",IP(A--D,L(N,N-(1,1),0,10)));
+	                                                                                                                                                         ^
+	question_3054-1.asy: 14.154: no matching variable 'MP'
+	pair A = MP("A",(-5sqrt(3),0)), B = MP("B",(0,5),N), C = MP("C",(5,0)), M = D(MP("M",0.5(B+C),NE)), D = MP("D",IP(L(A,incenter(A,B,C),0,2),B--C),N), H = MP("H",foot(A,B,C),N), N = MP("N",0.5(H+M),NE), P = MP("P",IP(A--D,L(N,N-(1,1),0,10)));
+	                                                                                                                                                                                    ^
+	question_3054-1.asy: 14.181: no matching variable 'MP'
+	pair A = MP("A",(-5sqrt(3),0)), B = MP("B",(0,5),N), C = MP("C",(5,0)), M = D(MP("M",0.5(B+C),NE)), D = MP("D",IP(L(A,incenter(A,B,C),0,2),B--C),N), H = MP("H",foot(A,B,C),N), N = MP("N",0.5(H+M),NE), P = MP("P",IP(A--D,L(N,N-(1,1),0,10)));
+	                                                                                                                                                                                                                            ^
+	question_3054-1.asy: 14.221: no matching variable 'L'
+[ASY ERROR] question_3102-1.asy
+	error: could not load module 'cse5'
+[ASY ERROR] question_3222-1.asy
+	xaxis(-3,8,Arrows(4));
+	     ^
+	question_3222-1.asy: 19.6: call of function 'xaxis(int, int, bool(picture, path, pen, marginT(path, pen)))' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_7158-1.asy
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_7270-1.asy
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_7494-1.asy
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_7678-1.asy
+	xaxis(-3.5,8.83,defaultpen+black,Ticks(laxis,Step=2.0,Size=2),Arrows(6),above=true);
+	                                      ^
+	question_7678-1.asy: 22.39: call of function 'Ticks(Label, real Step, int Size)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_8470-1.asy
+	xaxis(-3,3,Ticks(f, 1.0));
+	                ^
+	question_8470-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_9182-1.asy
+	pair p = IP(w--x, u--y);
+	         ^
+	question_9182-1.asy: 19.10: no matching variable 'IP'
+[ASY ERROR] question_9590-1.asy
+	xaxis(a,YZero(),-6,6,Ticks(beginlabel=false,Step=20,step=2));
+	                          ^
+	question_9590-1.asy: 18.27: call of function 'Ticks(bool beginlabel, int Step, int step)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_10198-1.asy
+	xaxis(xmin,xmax,defaultpen+black,Ticks(laxis,Step=2.0,Size=2,NoZero),Arrows(6),above=true);
+	                                      ^
+	question_10198-1.asy: 21.39: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(xmin,xmax,defaultpen+black,Ticks(laxis,Step=2.0,Size=2,NoZero),Arrows(6),above=true);
+	                                                             ^
+	question_10198-1.asy: 21.62: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_11670-1.asy
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9
+[ASY ERROR] question_401-1.asy
+	xaxis("$x$",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                           ^
+	question_401-1.asy: 30.28: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("$x$",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                                  ^
+	question_401-1.asy: 30.51: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_545-1.asy
+	};
+	^
+	question_545-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_545-1.asy'
+[ASY ERROR] question_553-1.asy
+	xaxis(-3,3,Ticks(f, 2.0));
+	                ^
+	question_553-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_961-1.asy
+	};
+	^
+	question_961-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_961-1.asy'
 [ASY ERROR] question_1009-1.asy
-Command '['asy', 'question_1009-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'cse5'
 [ASY ERROR] question_1145-1.asy
-Command '['asy', 'question_1145-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2593-2.asy
-Command '['asy', 'question_2593-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2601-1.asy
-Command '['asy', 'question_2601-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2625-1.asy
-Command '['asy', 'question_2625-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2641-1.asy
-Command '['asy', 'question_2641-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_1145-1.asy: 85.1: syntax error: 
+	error: could not load module 'question_1145-1.asy'
+[ASY ERROR] question_2649-1.asy
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9
 [ASY ERROR] question_2665-1.asy
-Command '['asy', 'question_2665-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2673-1.asy
-Command '['asy', 'question_2673-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2681-1.asy
-Command '['asy', 'question_2681-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2745-1.asy
-Command '['asy', 'question_2745-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2777-1.asy
-Command '['asy', 'question_2777-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2897-1.asy
-Command '['asy', 'question_2897-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2913-1.asy
-Command '['asy', 'question_2913-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2921-1.asy
-Command '['asy', 'question_2921-1.asy']' returned non-zero exit status 1.
+	xaxis(0,16,Ticks("%",1.0));
+	                ^
+	question_2665-1.asy: 16.17: call of function 'Ticks(string, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_2713-1.asy
+	xaxis(Arrows(4));
+	     ^
+	question_2713-1.asy: 16.6: call of function 'xaxis(bool(picture, path, pen, marginT(path, pen)))' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
 [ASY ERROR] question_2961-1.asy
-Command '['asy', 'question_2961-1.asy']' returned non-zero exit status 1.
+	pair w=dir(alpha)*W, x=dir(alpha)*X, y=dir(alpha)*Y, z=dir(alpha)*Z;
+	           ^
+	question_2961-1.asy: 15.12: no matching variable 'alpha'
+	pair w=dir(alpha)*W, x=dir(alpha)*X, y=dir(alpha)*Y, z=dir(alpha)*Z;
+	                           ^
+	question_2961-1.asy: 15.28: no matching variable 'alpha'
+	pair w=dir(alpha)*W, x=dir(alpha)*X, y=dir(alpha)*Y, z=dir(alpha)*Z;
+	                                           ^
+	question_2961-1.asy: 15.44: no matching variable 'alpha'
+	pair w=dir(alpha)*W, x=dir(alpha)*X, y=dir(alpha)*Y, z=dir(alpha)*Z;
+	                                                           ^
+	question_2961-1.asy: 15.60: no matching variable 'alpha'
 [ASY ERROR] question_2969-1.asy
-Command '['asy', 'question_2969-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2969-2.asy
-Command '['asy', 'question_2969-2.asy']' returned non-zero exit status 1.
+	pathpen = linewidth(0.7);
+	^
+	question_2969-1.asy: 13.1: no matching variable 'pathpen'
 [ASY ERROR] question_3001-1.asy
-Command '['asy', 'question_3001-1.asy']' returned non-zero exit status 1.
+	pointpen=black;
+	^
+	question_3001-1.asy: 14.1: no matching variable 'pointpen'
 [ASY ERROR] question_3017-1.asy
-Command '['asy', 'question_3017-1.asy']' returned non-zero exit status 1.
+	pointpen=black;
+	^
+	question_3017-1.asy: 15.1: no matching variable 'pointpen'
 [ASY ERROR] question_3105-1.asy
-Command '['asy', 'question_3105-1.asy']' returned non-zero exit status 1.
+	MP("B",(-8/3,16*sqrt(2)/3),W);
+	^
+	question_3105-1.asy: 16.1: no matching variable 'MP'
 [ASY ERROR] question_3129-1.asy
-Command '['asy', 'question_3129-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3137-1.asy
-Command '['asy', 'question_3137-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3153-1.asy
-Command '['asy', 'question_3153-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3225-1.asy
-Command '['asy', 'question_3225-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3241-1.asy
-Command '['asy', 'question_3241-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3337-2.asy
-Command '['asy', 'question_3337-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3353-1.asy
-Command '['asy', 'question_3353-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3377-1.asy
-Command '['asy', 'question_3377-1.asy']' returned non-zero exit status 1.
+	MP("A",(0,0),W);
+	^
+	question_3129-1.asy: 14.1: no matching variable 'MP'
+[ASY ERROR] question_3217-1.asy
+	xaxis("$x$",xmin,xmax,defaultpen+black,Arrows(4),above=true);
+	     ^
+	question_3217-1.asy: 27.6: call of function 'xaxis(string, real, real, pen, bool(picture, path, pen, marginT(path, pen)), bool above)' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_4249-1.asy
+	xaxis(xmin,xmax,Ticks(laxis,Step=20.0,Size=2,NoZero),Arrows(6),above=true);
+	                     ^
+	question_4249-1.asy: 21.22: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis(xmin,xmax,Ticks(laxis,Step=20.0,Size=2,NoZero),Arrows(6),above=true);
+	                                             ^
+	question_4249-1.asy: 21.46: use of variable 'NoZero' is ambiguous
 [TEX ERROR] question_4401.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_0', 'questions_tex_files\\question_4401.tex']' returned non-zero exit status 1.
-[ASY ERROR] question_4561-1.asy
-Command '['asy', 'question_4561-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_5561-1.asy
-Command '['asy', 'question_5561-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_5841-1.asy
-Command '['asy', 'question_5841-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6313-1.asy
-Command '['asy', 'question_6313-1.asy']' returned non-zero exit status 1.
+
 [ASY ERROR] question_6801-1.asy
-Command '['asy', 'question_6801-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6833-1.asy
-Command '['asy', 'question_6833-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6833-2.asy
-Command '['asy', 'question_6833-2.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_6977-1.asy
-Command '['asy', 'question_6977-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7001-1.asy
-Command '['asy', 'question_7001-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_7017-1.asy
-Command '['asy', 'question_7017-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_7433-1.asy
-Command '['asy', 'question_7433-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7433-2.asy
-Command '['asy', 'question_7433-2.asy']' returned non-zero exit status 1.
+	error: could not load module 'cse5'
+[ASY ERROR] question_8057-1.asy
+	xaxis(-1,3,Ticks(f, 1.0));
+	                ^
+	question_8057-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_8073-1.asy
+	xaxis(-3,3,Ticks(f, 1.0));
+	                ^
+	question_8073-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_8313-1.asy
+	xaxis(-1.5,3.17,Ticks(f, 1.0));
+	                     ^
+	question_8313-1.asy: 15.22: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_8641-1.asy
+	xaxis(0,4,Ticks(f, 1.0));
+	               ^
+	question_8641-1.asy: 15.16: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [ASY ERROR] question_8753-1.asy
-Command '['asy', 'question_8753-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9169-1.asy
-Command '['asy', 'question_9169-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9241-1.asy
-Command '['asy', 'question_9241-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9289-1.asy
-Command '['asy', 'question_9289-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9329-1.asy
-Command '['asy', 'question_9329-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9353-1.asy
-Command '['asy', 'question_9353-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9369-1.asy
-Command '['asy', 'question_9369-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9377-1.asy
-Command '['asy', 'question_9377-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9393-1.asy
-Command '['asy', 'question_9393-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9457-1.asy
-Command '['asy', 'question_9457-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9521-1.asy
-Command '['asy', 'question_9521-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9577-1.asy
-Command '['asy', 'question_9577-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9617-1.asy
-Command '['asy', 'question_9617-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9633-1.asy
-Command '['asy', 'question_9633-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9633-2.asy
-Command '['asy', 'question_9633-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9937-1.asy
-Command '['asy', 'question_9937-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11201-1.asy
-Command '['asy', 'question_11201-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11201-2.asy
-Command '['asy', 'question_11201-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11217-1.asy
-Command '['asy', 'question_11217-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11217-2.asy
-Command '['asy', 'question_11217-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11657-1.asy
-Command '['asy', 'question_11657-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11657-2.asy
-Command '['asy', 'question_11657-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12073-1.asy
-Command '['asy', 'question_12073-1.asy']' returned non-zero exit status 1.
+	++i){
+	   ^
+	question_8753-1.asy: 46.4: syntax error: 
+	error: could not load module 'question_8753-1.asy'
 [ASY ERROR] question_12177-1.asy
-Command '['asy', 'question_12177-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12281-1.asy
-Command '['asy', 'question_12281-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_12441-1.asy
-Command '['asy', 'question_12441-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_80-1.asy
+	xaxis(-3,3,Ticks(f, 1.0));
+	                ^
+	question_80-1.asy: 16.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
 [ASY ERROR] question_192-1.asy
-Command '['asy', 'question_192-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_192-2.asy
-Command '['asy', 'question_192-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_1824-1.asy
-Command '['asy', 'question_1824-1.asy']' returned non-zero exit status 1.
+	};
+	^
+	question_192-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_192-1.asy'
+[ASY ERROR] question_360-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_360-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_360-1.asy: 30.48: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_624-1.asy
+	};
+	^
+	question_624-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_624-1.asy'
+[ASY ERROR] question_816-1.asy
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                        ^
+	question_816-1.asy: 30.25: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                               ^
+	question_816-1.asy: 30.48: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_1416-1.asy
+	xaxis(-2.5,.75,Ticks(f, 1.0));
+	                    ^
+	question_1416-1.asy: 15.21: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_1704-1.asy
+	xaxis(-3,3,Ticks(f, 1.0));
+	                ^
+	question_1704-1.asy: 16.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_2104-1.asy
+	xaxis("$M_1$",-10,80);
+	     ^
+	question_2104-1.asy: 18.6: call of function 'xaxis(string, int, int)' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
 [TEX ERROR] question_2184.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_7', 'questions_tex_files\\question_2184.tex']' returned non-zero exit status 1.
+
 [ASY ERROR] question_2576-1.asy
-Command '['asy', 'question_2576-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2592-1.asy
-Command '['asy', 'question_2592-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2592-2.asy
-Command '['asy', 'question_2592-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2608-1.asy
-Command '['asy', 'question_2608-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2736-1.asy
-Command '['asy', 'question_2736-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2752-1.asy
-Command '['asy', 'question_2752-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2768-1.asy
-Command '['asy', 'question_2768-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2816-1.asy
-Command '['asy', 'question_2816-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2888-1.asy
-Command '['asy', 'question_2888-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2920-1.asy
-Command '['asy', 'question_2920-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2928-1.asy
-Command '['asy', 'question_2928-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2944-1.asy
-Command '['asy', 'question_2944-1.asy']' returned non-zero exit status 1.
+	pair r = IP(c--d, extend(a, q));
+	         ^
+	question_2576-1.asy: 33.10: no matching variable 'IP'
 [ASY ERROR] question_2952-1.asy
-Command '['asy', 'question_2952-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_2952-2.asy
-Command '['asy', 'question_2952-2.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_2952-1.asy: 13.1: no matching variable 'pointpen'
 [ASY ERROR] question_2976-1.asy
-Command '['asy', 'question_2976-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3016-1.asy
-Command '['asy', 'question_3016-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3080-1.asy
-Command '['asy', 'question_3080-1.asy']' returned non-zero exit status 1.
+	pointpen = black;
+	^
+	question_2976-1.asy: 14.1: no matching variable 'pointpen'
 [ASY ERROR] question_3104-1.asy
-Command '['asy', 'question_3104-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3160-1.asy
-Command '['asy', 'question_3160-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3200-1.asy
-Command '['asy', 'question_3200-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3232-1.asy
-Command '['asy', 'question_3232-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3256-1.asy
-Command '['asy', 'question_3256-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3264-1.asy
-Command '['asy', 'question_3264-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3272-1.asy
-Command '['asy', 'question_3272-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3272-2.asy
-Command '['asy', 'question_3272-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3312-2.asy
-Command '['asy', 'question_3312-2.asy']' returned non-zero exit status 3328.
+	MP("B",(0,0),SW);
+	^
+	question_3104-1.asy: 16.1: no matching variable 'MP'
 [ASY ERROR] question_3344-1.asy
-Command '['asy', 'question_3344-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3352-1.asy
-Command '['asy', 'question_3352-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3352-2.asy
-Command '['asy', 'question_3352-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3360-1.asy
-Command '['asy', 'question_3360-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3360-2.asy
-Command '['asy', 'question_3360-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_3736-1.asy
-Command '['asy', 'question_3736-1.asy']' returned non-zero exit status 1.
+	draw(D(MP("A", A, W))--D(MP("B", B, N))--D(MP("C", C, E))--D(MP("D", D, S))--A);
+	       ^
+	question_3344-1.asy: 14.8: no matching variable 'MP'
+	draw(D(MP("A", A, W))--D(MP("B", B, N))--D(MP("C", C, E))--D(MP("D", D, S))--A);
+	                         ^
+	question_3344-1.asy: 14.26: no matching variable 'MP'
+	draw(D(MP("A", A, W))--D(MP("B", B, N))--D(MP("C", C, E))--D(MP("D", D, S))--A);
+	                                           ^
+	question_3344-1.asy: 14.44: no matching variable 'MP'
+	draw(D(MP("A", A, W))--D(MP("B", B, N))--D(MP("C", C, E))--D(MP("D", D, S))--A);
+	                                                             ^
+	question_3344-1.asy: 14.62: no matching variable 'MP'
 [TEX ERROR] question_4464.tex
-Command '['pdflatex', '-interaction=nonstopmode', '-output-directory', 'build_files\\build_thread_7', 'questions_tex_files\\question_4464.tex']' returned non-zero exit status 1.
-[ASY ERROR] question_5648-1.asy
-Command '['asy', 'question_5648-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_5840-1.asy
-Command '['asy', 'question_5840-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6136-1.asy
-Command '['asy', 'question_6136-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6136-2.asy
-Command '['asy', 'question_6136-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_6184-1.asy
-Command '['asy', 'question_6184-1.asy']' returned non-zero exit status 1.
+
+[ASY ERROR] question_6072-1.asy
+	  _shipout(prefix,f,currentpatterns,format,wait,view,t);
+	          ^
+	C:\Program Files\Asymptote/plain_shipout.asy: 117.11: runtime: Command exited abnormally: pdflatex \nonstopmode\input question_6072-1_.tex 
 [ASY ERROR] question_7200-1.asy
-Command '['asy', 'question_7200-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'cse5'
 [ASY ERROR] question_7432-1.asy
-Command '['asy', 'question_7432-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7432-2.asy
-Command '['asy', 'question_7432-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7432-3.asy
-Command '['asy', 'question_7432-3.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7432-4.asy
-Command '['asy', 'question_7432-4.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_7432-5.asy
-Command '['asy', 'question_7432-5.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9200-1.asy
-Command '['asy', 'question_9200-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9200-2.asy
-Command '['asy', 'question_9200-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9208-1.asy
-Command '['asy', 'question_9208-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9232-1.asy
-Command '['asy', 'question_9232-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9248-1.asy
-Command '['asy', 'question_9248-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9248-2.asy
-Command '['asy', 'question_9248-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9304-1.asy
-Command '['asy', 'question_9304-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9336-2.asy
-Command '['asy', 'question_9336-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9408-1.asy
-Command '['asy', 'question_9408-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9464-1.asy
-Command '['asy', 'question_9464-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9472-1.asy
-Command '['asy', 'question_9472-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9488-2.asy
-Command '['asy', 'question_9488-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9584-1.asy
-Command '['asy', 'question_9584-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9592-1.asy
-Command '['asy', 'question_9592-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9600-1.asy
-Command '['asy', 'question_9600-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_9600-2.asy
-Command '['asy', 'question_9600-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_10240-2.asy
-Command '['asy', 'question_10240-2.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_11184-1.asy
-Command '['asy', 'question_11184-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
+[ASY ERROR] question_8096-1.asy
+	};
+	^
+	question_8096-1.asy: 77.1: syntax error: 
+	error: could not load module 'question_8096-1.asy'
+[ASY ERROR] question_8224-1.asy
+	xaxis("$x$",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                           ^
+	question_8224-1.asy: 30.28: call of function 'Ticks(Label, real Step, int Size, <overloaded>)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+	xaxis("$x$",xmin,xmax,Ticks(laxis,Step=1.0,Size=2,NoZero),Arrows(6),above=true);
+	                                                  ^
+	question_8224-1.asy: 30.51: use of variable 'NoZero' is ambiguous
+[ASY ERROR] question_9320-1.asy
+	xaxis(0,3,Ticks(f, 1.0));
+	               ^
+	question_9320-1.asy: 15.16: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_9360-1.asy
+	xaxis(-2,3,Ticks(f, 1.0));
+	                ^
+	question_9360-1.asy: 15.17: call of function 'Ticks(Label, real)' is ambiguous:
+	
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
+	
+[ASY ERROR] question_9416-1.asy
+	xaxis("$x$",-5,11,Arrows);
+	     ^
+	question_9416-1.asy: 16.6: call of function 'xaxis(string, int, int, <overloaded>)' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+	xaxis("$x$",-5,11,Arrows);
+	                  ^
+	question_9416-1.asy: 16.19: use of variable 'Arrows' is ambiguous
+[ASY ERROR] question_9424-1.asy
+	xaxis(xmax=1.5,Arrows(4),above=true);
+	     ^
+	question_9424-1.asy: 22.6: call of function 'xaxis(real xmax, bool(picture, path, pen, marginT(path, pen)), bool above)' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_9504-1.asy
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9
+[ASY ERROR] question_9616-1.asy
+	xaxis(xmin,xmax,defaultpen+zzzzzz+linewidth(1.2),above=true);
+	     ^
+	question_9616-1.asy: 33.6: call of function 'xaxis(real, real, pen, bool above)' is ambiguous:
+	
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	void(picture pic=<default>, Label L=<default>, void axis(picture, axisT)=<default>, real xmin=<default>, real xmax=<default>, pen p=<default>, void ticks(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)=<default>, bool arrow(picture, path, pen, marginT(path, pen))=<default>, marginT margin(path, pen)=<default>, bool above=<default>)
+	
+[ASY ERROR] question_11432-1.asy
+	      0 [main] asy 9686 fhandler_base::fork_fixup: /proc/registry64/HKEY_CURRENT_USER/Software/GPL Ghostscript - Win32 error 50, handle io_handle<0x0>
+	Cannot execute pdflatex
+	Please put in a file config.asy: 
+	
+	import settings;
+	texpath="LOCATION";
+	
+	where LOCATION specifies the location of texpath.
+	
+	Alternatively, set the environment variable ASYMPTOTE_TEXPATH
+	or use the command line option -texpath="LOCATION". For further details, see
+	https://asymptote.sourceforge.io/doc/Configuring.html
+	https://asymptote.sourceforge.io/doc/Search-paths.html
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: 
 [ASY ERROR] question_11880-1.asy
-Command '['asy', 'question_11880-1.asy']' returned non-zero exit status 1.
+	pair r = IP(extend(s, u), extend(t, v));
+	         ^
+	question_11880-1.asy: 30.10: no matching variable 'IP'
 [ASY ERROR] question_12048-1.asy
-Command '['asy', 'question_12048-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12096-1.asy
-Command '['asy', 'question_12096-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12120-1.asy
-Command '['asy', 'question_12120-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12160-1.asy
-Command '['asy', 'question_12160-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_12176-1.asy
-Command '['asy', 'question_12176-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
 [ASY ERROR] question_12184-1.asy
-Command '['asy', 'question_12184-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12240-1.asy
-Command '['asy', 'question_12240-1.asy']' returned non-zero exit status 3328.
-[ASY ERROR] question_12280-1.asy
-Command '['asy', 'question_12280-1.asy']' returned non-zero exit status 1.
-[ASY ERROR] question_12328-1.asy
-Command '['asy', 'question_12328-1.asy']' returned non-zero exit status 1.
+	error: could not load module 'TrigMacros'
