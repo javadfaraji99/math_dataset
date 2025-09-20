@@ -25,7 +25,6 @@ def compile_tex_file(thread_id, tex_files, source_folder, build_folder, pbar):
 
     produced_main_pdfs = []
     produced_asy_pdfs = []
-
     simple_log_local = []
     error_log_local = []
     asy_log_local = []
@@ -35,49 +34,49 @@ def compile_tex_file(thread_id, tex_files, source_folder, build_folder, pbar):
         tex_path = os.path.join(source_folder, tex_file)
 
         try:
-            # First pdflatex run
-            result = subprocess.run(
-                ["pdflatex", "-interaction=nonstopmode", "-output-directory", thread_build_folder, tex_path],
-                capture_output=True, text=True
-            )
-            if result.returncode != 0:
-                indented_output = indent_output(result.stdout)
+            # --- First pdflatex run ---
+            try:
+                subprocess.run(
+                    ["pdflatex", "-interaction=nonstopmode", "-output-directory", thread_build_folder, tex_path],
+                    check=True, text=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE
+                )
+            except subprocess.CalledProcessError as e:
+                indented_output = indent_output(e.stderr or "")
                 error_log_local.append(f"[TEX ERROR] {tex_file}\n{indented_output}\n")
                 simple_log_local.append(f"{tex_file}\n")
                 pbar.update(1)
                 continue
 
-            # Check if .asy files exist
             asy_files = [f for f in os.listdir(thread_build_folder)
                          if f.startswith(base_name) and f.endswith(".asy")]
 
             asy_success = True
             if asy_files:
                 for f in asy_files:
-                    asy_path = os.path.join(thread_build_folder, f)
-                    result = subprocess.run(
-                        ["asy", f], cwd=thread_build_folder,
-                        capture_output=True, text=True
-                    )
-                    if result.returncode != 0:
-                        indented_output = indent_output(result.stdout)
+                    try:
+                        subprocess.run(
+                            ["asy", f],
+                            cwd=thread_build_folder,
+                            check=True,stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True
+                        )
+                    except subprocess.CalledProcessError as e:
+                        indented_output = indent_output(e.stderr or "")
                         error_log_local.append(f"[ASY ERROR] {f}\n{indented_output}\n")
                         asy_success = False
                         break
 
+                # --- Second pdflatex run
                 if asy_success:
-                    # Second pdflatex run only if all Asy succeeded
-                    result = subprocess.run(
+                    subprocess.run(
                         ["pdflatex", "-interaction=nonstopmode", "-output-directory", thread_build_folder, tex_path],
-                        capture_output=True, text=True
+                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
                     )
-                    if result.returncode != 0:
-                        indented_output = indent_output(result.stdout)
-                        error_log_local.append(f"[TEX (2nd run) ERROR] {tex_file}\n{indented_output}\n")
-                        simple_log_local.append(f"{tex_file}\n")
-                        pbar.update(1)
-                        continue
-            # Collect outputs only if no errors so far
+                else:
+                    simple_log_local.append(f"{tex_file}\n")
+                    pbar.update(1)
+                    continue
+
+            # --- Collect results only if no errors so far ---
             main_pdf = os.path.join(thread_build_folder, base_name + ".pdf")
             if os.path.exists(main_pdf) and (not asy_files or asy_success):
                 produced_main_pdfs.append(main_pdf)
