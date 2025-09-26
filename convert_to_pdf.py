@@ -20,11 +20,42 @@ def indent_output(output: str) -> str:
         return ""
     return "\n".join("\t" + line for line in output.splitlines())
 
+def extract_latex_errors(latex_output):
+    """
+    Extract only the error portion from LaTeX output.
+    Errors occur after package loading (.fd files) and before final output phase.
+    """
+    lines = latex_output.splitlines()
+    error_lines = []
+    in_error_section = False
+    
+    for line in lines:
+        if '.fd)' in line and not in_error_section:
+            in_error_section = True
+            continue
 
+        if in_error_section and (
+            line.strip().startswith('[') and ']' in line or 
+            'Output written on' in line or                    
+            line.strip().startswith('(') and 'fonts/map/' in line or 
+            line.strip().startswith('(') and 'fonts/type1/' in line  
+        ):
+            break
+
+        if in_error_section:
+            error_lines.append(line)
+
+    error_text = '\n'.join(error_lines).strip()
+
+    if error_text:
+        return error_text
+    else:
+        return "No errors found in LaTeX output"
+    
 def run_subprocess_with_logging(cmd, cwd=None, capture_stdout_for_tex=False):
     """
     Run subprocess and capture stderr without blocking.
-    For LaTeX, also capture stdout since that's where detailed errors often go.
+    For LaTeX, also capture stdout and extract only the error portion.
     Uses temporary files to avoid PIPE buffer issues.
     """
     if capture_stdout_for_tex:
@@ -35,28 +66,28 @@ def run_subprocess_with_logging(cmd, cwd=None, capture_stdout_for_tex=False):
             stderr_path = stderr_file.name
             
             try:
-                process = subprocess.Popen(
+                result = subprocess.run(
                     cmd,
                     cwd=cwd,
                     stdout=stdout_file,
                     stderr=stderr_file,
                     text=True
                 )
-                
-                return_code = process.wait()
 
                 stdout_file.seek(0)
                 stderr_file.seek(0)
                 stdout_content = stdout_file.read()
                 stderr_content = stderr_file.read()
 
+                latex_errors = extract_latex_errors(stdout_content)
+                
                 combined_output = ""
-                if stdout_content.strip():
-                    combined_output += "STDOUT:\n" + stdout_content + "\n"
+                if latex_errors:
+                    combined_output += "LaTeX Errors:\n" + latex_errors + "\n"
                 if stderr_content.strip():
                     combined_output += "STDERR:\n" + stderr_content
                 
-                return return_code == 0, combined_output or "No error output captured"
+                return result.returncode == 0, combined_output or "No error output captured"
                 
             finally:
                 try:
@@ -65,24 +96,23 @@ def run_subprocess_with_logging(cmd, cwd=None, capture_stdout_for_tex=False):
                 except:
                     pass
     else:
+        # For Asymptote: only capture stderr
         with tempfile.NamedTemporaryFile(mode='w+', delete=False, suffix='.stderr') as stderr_file:
             stderr_path = stderr_file.name
             
             try:
-                process = subprocess.Popen(
+                result = subprocess.run(
                     cmd,
                     cwd=cwd,
                     stdout=subprocess.DEVNULL,
                     stderr=stderr_file,
                     text=True
                 )
-                
-                return_code = process.wait()
 
                 stderr_file.seek(0)
                 stderr_content = stderr_file.read()
                 
-                return return_code == 0, stderr_content
+                return result.returncode == 0, stderr_content
                 
             finally:
                 try:
