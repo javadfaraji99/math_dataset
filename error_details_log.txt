@@ -12,16 +12,6 @@
 	                                                 
 	l.16 ... can set up the proportion $\frac{120}{50}
 	                                                  =\frac{d}{70}$. If we solv...
-[ASY ERROR] question_356-1.asy
-	};
-	^
-	question_356-1.asy: 79.1: syntax error: 
-	error: could not load module 'question_356-1.asy'
-[ASY ERROR] question_1380-1.asy
-	};
-	^
-	question_1380-1.asy: 86.1: syntax error: 
-	error: could not load module 'question_1380-1.asy'
 [TEX ERROR] question_4996.tex
 	LaTeX Errors:
 	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
@@ -32,17 +22,6 @@
 	! Undefined control sequence.
 	l.16 ... by one, we see that $7 \nmid 972, 5 \nmid
 	                                                   954$, but $3$ and $6$ bot...
-[ASY ERROR] question_6996-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7876-1.asy
-	};
-	^
-	question_7876-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_7876-1.asy'
-[ASY ERROR] question_9628-1.asy
-	draw(rightanglemark((1,1),(4,1),(4,4)));
-	     ^
-	question_9628-1.asy: 22.6: no matching variable 'rightanglemark'
 [ASY ERROR] question_10500-1.asy
 	draw(shift(0,0,-1/2)*scale(s,s,3/2)*unitcone,rgb(.6,.6,1));
 	          ^
@@ -50,77 +29,6 @@
 	draw(shift(0,0,-1/2)*scale(s,s,3/2)*unitcone,rgb(.6,.6,1));
 	                                    ^
 	question_10500-1.asy: 18.37: no matching variable 'unitcone'
-[ASY ERROR] question_12308-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_485-1.asy
-	};
-	^
-	question_485-1.asy: 86.1: syntax error: 
-	error: could not load module 'question_485-1.asy'
-[ASY ERROR] question_1173-1.asy
-	};
-	^
-	question_1173-1.asy: 86.1: syntax error: 
-	error: could not load module 'question_1173-1.asy'
-[ASY ERROR] question_3037-1.asy
-	pair A = (8,10), B = (4.5,6.5), C= (9.75,8.25), F=foot(A,B,C), G=2*F-A;
-	                                                  ^
-	question_3037-1.asy: 20.51: no matching variable 'foot'
-[TEX ERROR] question_3053.tex
-	LaTeX Errors:
-	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
-	! Undefined control sequence.
-	<recently read> \measuredangle 
-	                               
-	l.9 In $\triangle RED$, $\measuredangle
-	                                        DRE=75^{\circ}$ and $\measuredangle ...
-	
-	! Undefined control sequence.
-	<recently read> \measuredangle 
-	                               
-	l.9 ...edangle DRE=75^{\circ}$ and $\measuredangle
-	                                                   RED=45^{\circ}$. $RD=1$. ...
-	
-	
-	Package asymptote Warning: file `question_3053-1.pdf' not found on input line 6
-	0.
-	
-	
-	Underfull \hbox (badness 10000) in paragraph at lines 19--62
-	
-	
-	Underfull \hbox (badness 10000) in paragraph at lines 19--62
-[ASY ERROR] question_7029-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7053-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7285-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7349-1.asy
-	error: could not load module 'TrigMacros'
-[TEX ERROR] question_9677.tex
-	LaTeX Errors:
-	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
-	! You can't use `macro parameter character #' in horizontal mode.
-	l.16 Solution #
-	               1
-	! You can't use `macro parameter character #' in horizontal mode.
-	l.28 Solution #
-	               2
-[ASY ERROR] question_10541-1.asy
-	i += 1/3)
-	        ^
-	question_10541-1.asy: 34.9: syntax error: 
-	error: could not load module 'question_10541-1.asy'
-[ASY ERROR] question_12173-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_12309-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_847-1.asy
-	};
-	^
-	question_847-1.asy: 86.1: syntax error: 
-	error: could not load module 'question_847-1.asy'
 [TEX ERROR] question_2143.tex
 	LaTeX Errors:
 	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
@@ -135,12 +43,6 @@
 	                    
 	l.9 ...e number of dollars from $$ 1$ to $$ 9999$ 
 	                                                  inclusive. The contestant ...
-[ASY ERROR] question_2743-1.asy
-	
-	^
-	question_2743-1.asy: 34.1: unexpected end of input
-	: 
-	error: could not load module 'question_2743-1.asy'
 [TEX ERROR] question_4135.tex
 	LaTeX Errors:
 	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
@@ -160,42 +62,50 @@
 	! Undefined control sequence.
 	l.18 ... we can easily verify that $10^6 - 1 \nmid
 	                                                   10^a - 1$ for $1 \le a \l...
-[ASY ERROR] question_7639-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_8039-1.asy
-	};
-	^
-	question_8039-1.asy: 86.1: syntax error: 
-	error: could not load module 'question_8039-1.asy'
-[ASY ERROR] question_12183-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_12407-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_75-1.asy
-	};
-	^
-	question_75-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_75-1.asy'
-[ASY ERROR] question_435-1.asy
-	};
-	^
-	question_435-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_435-1.asy'
-[ASY ERROR] question_1051-1.asy
-	};
-	^
-	question_1051-1.asy: 86.1: syntax error: 
-	error: could not load module 'question_1051-1.asy'
-[ASY ERROR] question_1307-1.asy
-	};
-	^
-	question_1307-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_1307-1.asy'
-[ASY ERROR] question_1323-1.asy
-	};
-	^
-	question_1323-1.asy: 86.1: syntax error: 
-	error: could not load module 'question_1323-1.asy'
+[ASY ERROR] question_5887-2.asy
+	No error details captured
+[TEX ERROR] question_3053.tex
+	LaTeX Errors:
+	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+	! Undefined control sequence.
+	<recently read> \measuredangle 
+	                               
+	l.9 In $\triangle RED$, $\measuredangle
+	                                        DRE=75^{\circ}$ and $\measuredangle ...
+	
+	! Undefined control sequence.
+	<recently read> \measuredangle 
+	                               
+	l.9 ...edangle DRE=75^{\circ}$ and $\measuredangle
+	                                                   RED=45^{\circ}$. $RD=1$. ...
+	
+	
+	Package asymptote Warning: file `question_3053-1.pdf' not found on input line 5
+	9.
+	
+	
+	Underfull \hbox (badness 10000) in paragraph at lines 19--61
+	
+	
+	Underfull \hbox (badness 10000) in paragraph at lines 19--61
+[ASY ERROR] question_5709-1.asy
+	  _shipout(prefix,f,currentpatterns,format,wait,view,t);
+	          ^
+	C:\Program Files\Asymptote/plain_shipout.asy: 117.11: runtime: Command exited abnormally: pdflatex \nonstopmode\input question_5709-1_.tex 
+[TEX ERROR] question_9677.tex
+	LaTeX Errors:
+	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+	! You can't use `macro parameter character #' in horizontal mode.
+	l.16 Solution #
+	               1
+	! You can't use `macro parameter character #' in horizontal mode.
+	l.28 Solution #
+	               2
+[ASY ERROR] question_10541-1.asy
+	i += 1/3)
+	        ^
+	question_10541-1.asy: 33.9: syntax error: 
+	error: could not load module 'question_10541-1.asy'
 [TEX ERROR] question_3059.tex
 	LaTeX Errors:
 	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
@@ -207,35 +117,22 @@
 	
 	
 	Package asymptote Warning: file `question_3059-1.pdf' not found on input line 4
-	6.
+	5.
 	
 	
-	Underfull \hbox (badness 10000) in paragraph at lines 11--48
+	Underfull \hbox (badness 10000) in paragraph at lines 11--47
 	
 	
-	Underfull \hbox (badness 10000) in paragraph at lines 11--48
+	Underfull \hbox (badness 10000) in paragraph at lines 11--47
 [ASY ERROR] question_3907-1.asy
 	++i)
 	   ^
-	question_3907-1.asy: 34.4: syntax error: 
+	question_3907-1.asy: 33.4: syntax error: 
 	error: could not load module 'question_3907-1.asy'
-[ASY ERROR] question_6971-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7211-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7363-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7411-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7443-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_12267-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_1514-1.asy
-	};
-	^
-	question_1514-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_1514-1.asy'
+[ASY ERROR] question_5787-1.asy
+	  _shipout(prefix,f,currentpatterns,format,wait,view,t);
+	          ^
+	C:\Program Files\Asymptote/plain_shipout.asy: 117.11: runtime: Command exited abnormally: pdflatex \nonstopmode\input question_5787-1_.tex 
 [TEX ERROR] question_4226.tex
 	LaTeX Errors:
 	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
@@ -265,56 +162,19 @@
 	LaTeX Errors:
 	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
 	Overfull \hbox (5.76698pt too wide) detected at line 17
-[ASY ERROR] question_7282-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7970-1.asy
-	};
-	^
-	question_7970-1.asy: 86.1: syntax error: 
-	error: could not load module 'question_7970-1.asy'
-[ASY ERROR] question_8410-1.asy
-	};
-	^
-	question_8410-1.asy: 86.1: syntax error: 
-	error: could not load module 'question_8410-1.asy'
-[ASY ERROR] question_12170-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_545-1.asy
-	};
-	^
-	question_545-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_545-1.asy'
-[ASY ERROR] question_961-1.asy
-	};
-	^
-	question_961-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_961-1.asy'
-[ASY ERROR] question_1145-1.asy
-	};
-	^
-	question_1145-1.asy: 86.1: syntax error: 
-	error: could not load module 'question_1145-1.asy'
-[ASY ERROR] question_2665-1.asy
-	xaxis(0,16,Ticks("%",1.0));
-	                ^
-	question_2665-1.asy: 17.17: call of function 'Ticks(string, real)' is ambiguous:
-	
-	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
-	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
-	
 [ASY ERROR] question_2961-1.asy
 	pair w=dir(alpha)*W, x=dir(alpha)*X, y=dir(alpha)*Y, z=dir(alpha)*Z;
 	           ^
-	question_2961-1.asy: 18.12: no matching variable 'alpha'
+	question_2961-1.asy: 17.12: no matching variable 'alpha'
 	pair w=dir(alpha)*W, x=dir(alpha)*X, y=dir(alpha)*Y, z=dir(alpha)*Z;
 	                           ^
-	question_2961-1.asy: 18.28: no matching variable 'alpha'
+	question_2961-1.asy: 17.28: no matching variable 'alpha'
 	pair w=dir(alpha)*W, x=dir(alpha)*X, y=dir(alpha)*Y, z=dir(alpha)*Z;
 	                                           ^
-	question_2961-1.asy: 18.44: no matching variable 'alpha'
+	question_2961-1.asy: 17.44: no matching variable 'alpha'
 	pair w=dir(alpha)*W, x=dir(alpha)*X, y=dir(alpha)*Y, z=dir(alpha)*Z;
 	                                                           ^
-	question_2961-1.asy: 18.60: no matching variable 'alpha'
+	question_2961-1.asy: 17.60: no matching variable 'alpha'
 [TEX ERROR] question_4401.tex
 	LaTeX Errors:
 	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
@@ -331,31 +191,27 @@
 	     
 	
 	Overfull \hbox (107.19821pt too wide) in paragraph at lines 11--12
-[ASY ERROR] question_6801-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_6977-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7017-1.asy
-	error: could not load module 'TrigMacros'
+[ASY ERROR] question_7425-1.asy
+	Cannot execute pdflatex
+	Please put in a file config.asy: 
+	
+	import settings;
+	texpath="LOCATION";
+	
+	where LOCATION specifies the location of texpath.
+	
+	Alternatively, set the environment variable ASYMPTOTE_TEXPATH
+	or use the command line option -texpath="LOCATION". For further details, see
+	https://asymptote.sourceforge.io/doc/Configuring.html
+	https://asymptote.sourceforge.io/doc/Search-paths.html
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9
 [ASY ERROR] question_8753-1.asy
 	++i){
 	   ^
-	question_8753-1.asy: 49.4: syntax error: 
+	question_8753-1.asy: 48.4: syntax error: 
 	error: could not load module 'question_8753-1.asy'
-[ASY ERROR] question_12177-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_12441-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_414-1.asy
-	};
-	^
-	question_414-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_414-1.asy'
-[ASY ERROR] question_630-1.asy
-	};
-	^
-	question_630-1.asy: 79.1: syntax error: 
-	error: could not load module 'question_630-1.asy'
 [TEX ERROR] question_1110.tex
 	LaTeX Errors:
 	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
@@ -387,32 +243,12 @@
 [ASY ERROR] question_2950-1.asy
 	} // projection of point A onto line BC triple projectionofpointontoline(triple A, triple B, triple C) { return lineintersectplan(B, B - C, A, B - C);
 	^
-	question_2950-1.asy: 18.1: syntax error: 
+	question_2950-1.asy: 17.1: syntax error: 
 	error: could not load module 'question_2950-1.asy'
-[ASY ERROR] question_7158-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7270-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_7494-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_9590-1.asy
-	xaxis(a,YZero(),-6,6,Ticks(beginlabel=false,Step=20,step=2));
-	                          ^
-	question_9590-1.asy: 19.27: call of function 'Ticks(bool beginlabel, int Step, int step)' is ambiguous:
-	
-	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
-	void(frame, transform, Label, pair, path, path, pen, bool(picture, path, pen, marginT(path, pen)), marginT(path, pen), ticklocate, int[], bool opposite=<default>)(Label format=<default>, string ticklabel(real)=<default>, bool beginlabel=<default>, bool endlabel=<default>, int N=<default>, int n=<default>, real Step=<default>, real step=<default>, bool begin=<default>, bool end=<default>, tickvalues modify(tickvalues)=<default>, real Size=<default>, real size=<default>, bool extend=<default>, pen pTick=<default>, pen ptick=<default>)
-	
-[ASY ERROR] question_192-1.asy
-	};
-	^
-	question_192-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_192-1.asy'
-[ASY ERROR] question_624-1.asy
-	};
-	^
-	question_624-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_624-1.asy'
+[ASY ERROR] question_5614-2.asy
+	  pair m=min(f);
+	  ^
+	C:\Program Files\Asymptote/plain_shipout.asy: 113.3: runtime: read from pipe failed: errno=9
 [TEX ERROR] question_2184.tex
 	LaTeX Errors:
 	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
@@ -439,6 +275,12 @@
 	Overfull \hbox (102.85191pt too wide) in paragraph at lines 9--11
 	\OT1/cmr/m/n/10 bowlers 1 through 5 re-ceive the prizes? $[] 10 [] 16 [] 24 [] 
 	120 [] []$
+[ASY ERROR] question_2472-1.asy
+	GPL Ghostscript 10.05.0: **** Could not open temporary file ''
+	GPL Ghostscript 10.05.0: ERROR: invalidfileaccess (-9) on closing pdfwrite device.
+	  _shipout(prefix,f,currentpatterns,format,wait,view,t);
+	          ^
+	C:\Program Files\Asymptote/plain_shipout.asy: 117.11: runtime: shipout failed
 [TEX ERROR] question_4464.tex
 	LaTeX Errors:
 	(C:\Users\plo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
@@ -448,16 +290,19 @@
 	! You can't use `macro parameter character #' in horizontal mode.
 	l.20 Solution #
 	               2
-[ASY ERROR] question_7432-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_8096-1.asy
-	};
-	^
-	question_8096-1.asy: 78.1: syntax error: 
-	error: could not load module 'question_8096-1.asy'
-[ASY ERROR] question_12048-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_12176-1.asy
-	error: could not load module 'TrigMacros'
-[ASY ERROR] question_12184-1.asy
-	error: could not load module 'TrigMacros'
+[ASY ERROR] question_5560-1.asy
+	Cannot execute pdflatex
+	Please put in a file config.asy: 
+	
+	import settings;
+	texpath="LOCATION";
+	
+	where LOCATION specifies the location of texpath.
+	
+	Alternatively, set the environment variable ASYMPTOTE_TEXPATH
+	or use the command line option -texpath="LOCATION". For further details, see
+	https://asymptote.sourceforge.io/doc/Configuring.html
+	https://asymptote.sourceforge.io/doc/Search-paths.html
+	    pic.addBox(position,position,min(f),max(f));
+	              ^
+	C:\Program Files\Asymptote/plain_Label.asy: 321.15: runtime: read from pipe failed: errno=9

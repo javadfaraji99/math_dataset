@@ -20,6 +20,7 @@ def indent_output(output: str) -> str:
         return ""
     return "\n".join("\t" + line for line in output.splitlines())
 
+
 def extract_latex_errors(latex_output):
     """
     Extract only the error portion from LaTeX output.
@@ -51,7 +52,8 @@ def extract_latex_errors(latex_output):
         return error_text
     else:
         return "No errors found in LaTeX output"
-    
+
+
 def run_subprocess_with_logging(cmd, cwd=None, capture_stdout_for_tex=False):
     """
     Run subprocess and capture stderr without blocking.
@@ -66,13 +68,15 @@ def run_subprocess_with_logging(cmd, cwd=None, capture_stdout_for_tex=False):
             stderr_path = stderr_file.name
             
             try:
-                result = subprocess.run(
+                process = subprocess.Popen(
                     cmd,
                     cwd=cwd,
                     stdout=stdout_file,
                     stderr=stderr_file,
                     text=True
                 )
+                
+                return_code = process.wait()
 
                 stdout_file.seek(0)
                 stderr_file.seek(0)
@@ -87,7 +91,7 @@ def run_subprocess_with_logging(cmd, cwd=None, capture_stdout_for_tex=False):
                 if stderr_content.strip():
                     combined_output += "STDERR:\n" + stderr_content
                 
-                return result.returncode == 0, combined_output or "No error output captured"
+                return return_code == 0, combined_output or "No error output captured"
                 
             finally:
                 try:
@@ -96,29 +100,31 @@ def run_subprocess_with_logging(cmd, cwd=None, capture_stdout_for_tex=False):
                 except:
                     pass
     else:
-        # For Asymptote: only capture stderr
         with tempfile.NamedTemporaryFile(mode='w+', delete=False, suffix='.stderr') as stderr_file:
             stderr_path = stderr_file.name
             
             try:
-                result = subprocess.run(
+                process = subprocess.Popen(
                     cmd,
                     cwd=cwd,
                     stdout=subprocess.DEVNULL,
                     stderr=stderr_file,
                     text=True
                 )
+                
+                return_code = process.wait()
 
                 stderr_file.seek(0)
                 stderr_content = stderr_file.read()
                 
-                return result.returncode == 0, stderr_content
+                return return_code == 0, stderr_content
                 
             finally:
                 try:
                     os.unlink(stderr_path)
                 except:
                     pass
+
 
 def compile_tex_file(thread_id, tex_files, source_folder, build_folder, pbar):
     thread_build_folder = os.path.join(build_folder, f"build_thread_{thread_id}")

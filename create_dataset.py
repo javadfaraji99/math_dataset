@@ -8,6 +8,9 @@ def process_asy_blocks(text):
         content = match.group(1).strip()
 
         content = content.replace("Circle", "circle")
+        content = content.replace("import graph", "")
+        content = content.replace("import cse5", "")
+        content = content.replace("import olympiad", "")
 
         has_xaxis = re.search(r'xaxis', content, re.IGNORECASE)
         has_yaxis = re.search(r'yaxis', content, re.IGNORECASE)
@@ -15,14 +18,13 @@ def process_asy_blocks(text):
         lines = [line.strip() for line in content.split(";") if line.strip()]
         lines = [line + ";" for line in lines]
 
-        lines = [line for line in lines if ("import graph" or "import olympiad" or "import cse5") not in line.strip()]
-
         lines.insert(0,"size(6cm);")
         lines.insert(0,"currentpicture.fit();")
+        lines.insert(0,"import olympiad;")
+        
         if not (has_xaxis or has_yaxis):
             lines.insert(0, "import cse5;")
-            lines.insert(0, "import olympiad;")
-        lines.insert(0, "import graph;")
+
 
         formatted_block = "\n\\leavevmode \\\\\n\\begin{asy}\n" + "\n".join(lines) + "\n\\end{asy}\n\\leavevmode\\\\\n"
         return formatted_block
