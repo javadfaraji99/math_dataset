@@ -1,0 +1,1 @@
+for %f in (*.pdf) do start "" "C:\Program Files (x86)\Foxit Software\Foxit PDF Reader\FoxitPDFReader.exe" "%~ff"
