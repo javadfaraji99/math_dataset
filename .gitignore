@@ -1,0 +1,13 @@
+
+*.pdf
+*.tex
+*.asy
+*.log
+*.aux
+*.pre
+*.gz
+*.zip
+*.png
+*.json
+/Math
+questions_e_tex_files*
