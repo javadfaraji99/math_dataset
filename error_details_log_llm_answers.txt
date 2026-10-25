@@ -1,0 +1,3994 @@
+[RECOVERED - PDF PRODUCED] answer_2177.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.16 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.16 
+	     
+	
+	Overfull \hbox (184.90567pt too wide) in paragraph at lines 15--16
+[TEX ERROR] answer_4191.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_4803.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	
+	! LaTeX Error: Unicode character ∩ (U+2229)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.73 \end{verbatim}
+	                   
+	
+	Overfull \hbox (265.23857pt too wide) in paragraph at lines 81--81
+[RECOVERED - PDF PRODUCED] answer_7846.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.63 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.63 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.63 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.74 *   A = 10000 * (1 + 0.025)^
+	                                 20
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.75 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.75 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.75 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.76 *   A = 10000 * (1.025)^
+	                             20
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.77 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.77 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.77 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.78 *   1.025^
+	               20 ≈ 1.63861644...
+	
+	! LaTeX Error: Unicode character ≈ (U+2248)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.78 *   1.025^20 ≈
+	                      1.63861644...
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.79 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.79 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.79 
+	     
+	
+	! LaTeX Error: Unicode character ≈ (U+2248)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.80 *   A ≈
+	               16386.1644...
+[RECOVERED - PDF PRODUCED] answer_10690.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.43 ...: $A, B, C$ distinct, $A, C$ odd, $3 \nmid
+	                                                   B$.
+[RECOVERED - PDF PRODUCED] answer_12198.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	Overfull \hbox (34.94669pt too wide) in paragraph at lines 93--95
+	\OT1/cmr/m/it/10 The er-ror \OT1/cmtt/m/it/10 IndexError: list index out of ran
+	ge \OT1/cmr/m/it/10 oc-curred be-cause \OT1/cmtt/m/it/10 sp.solve(sp.Eq(X, imag
+	e[0]),
+	
+	Overfull \hbox (3.51584pt too wide) in paragraph at lines 98--99
+[RECOVERED - PDF PRODUCED] answer_457.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.15 ...ple of 7 but not 3 ($\implies 7|x, 3 \nmid
+	                                                   x$): $f(x) = 3x$.
+	! Undefined control sequence.
+	l.17 ...ple of 3 but not 7 ($\implies 3|x, 7 \nmid
+	                                                   x$): $f(x) = 7x$.
+	! Undefined control sequence.
+	l.19 ...r a multiple of 3 nor 7 ($\implies 3 \nmid
+	                                                   x, 7 \nmid x$): $f(x) = x...
+	
+	! Undefined control sequence.
+	l.19 ...e of 3 nor 7 ($\implies 3 \nmid x, 7 \nmid
+	                                                   x$): $f(x) = x+3$.
+[RECOVERED - PDF PRODUCED] answer_823.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12
+[RECOVERED - PDF PRODUCED] answer_2324.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	Overfull \hbox (286.23839pt too wide) in paragraph at lines 61--61
+[RECOVERED - PDF PRODUCED] answer_3449.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.92 
+	     
+	! Display math should end with $$.
+	<to be read again> 
+	                   \tex_par:D 
+	l.92 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.93 \binom{1/2}{n}
+	                    = \frac{1}{2^n n!} \prod_{i=0}^{n-1} (1-2i) = \frac{(-1)...
+	
+	! Extra }, or forgotten $.
+	\@genfrac ...begingroup #4\endgroup #2#3\relax #5}
+	                                                  }
+	l.93 \binom{1/2}{n}
+	                    = \frac{1}{2^n n!} \prod_{i=0}^{n-1} (1-2i) = \frac{(-1)...
+	
+	! Extra }, or forgotten $.
+	\@genfrac ...egingroup #4\endgroup #2#3\relax #5}}
+	                                                  
+	l.93 \binom{1/2}{n}
+	                    = \frac{1}{2^n n!} \prod_{i=0}^{n-1} (1-2i) = \frac{(-1)...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.94 
+	     
+	
+	! LaTeX Error: Bad math environment delimiter.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.95 \]
+	       
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.95 \]
+	       
+	! Display math should end with $$.
+	<to be read again> 
+	                   \endgroup 
+	l.95 \]
+	       
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.95 \]
+	       
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.95 \]
+	       
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.100 
+	      
+	! Display math should end with $$.
+	<to be read again> 
+	                   \tex_par:D 
+	l.100 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.101 4^
+	        n \binom{1/2}{n} = \frac{(-1)^{n-1} 2^n (2n-2)!}{n! 2^{n-1} (n-1)!} ...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.102 
+	      
+	
+	! LaTeX Error: Bad math environment delimiter.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.103 \]
+	        
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.103 \]
+	        
+	! Display math should end with $$.
+	<to be read again> 
+	                   \endgroup 
+	l.103 \]
+	        
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.108 
+	      
+	! Display math should end with $$.
+	<to be read again> 
+	                   \tex_par:D 
+	l.108 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.109 ...{\binom{1/2}{n} \cdot 4^n}{\binom{2n}{n}}
+	                                                   = \frac{(-1)^{n-1} 2/n}{2...
+	
+	! Extra }, or forgotten $.
+	\@genfrac ...begingroup #4\endgroup #2#3\relax #5}
+	                                                  }
+	l.109 ...{\binom{1/2}{n} \cdot 4^n}{\binom{2n}{n}}
+	                                                   = \frac{(-1)^{n-1} 2/n}{2...
+	
+	! Extra }, or forgotten $.
+	\@genfrac ...egingroup #4\endgroup #2#3\relax #5}}
+	                                                  
+	l.109 ...{\binom{1/2}{n} \cdot 4^n}{\binom{2n}{n}}
+	                                                   = \frac{(-1)^{n-1} 2/n}{2...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.109 ...{\binom{1/2}{n} \cdot 4^n}{\binom{2n}{n}}
+	                                                   = \frac{(-1)^{n-1} 2/n}{2...
+	
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.109 ...{\binom{1/2}{n} \cdot 4^n}{\binom{2n}{n}}
+	                                                   = \frac{(-1)^{n-1} 2/n}{2...
+	
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.109 ...{\binom{1/2}{n} \cdot 4^n}{\binom{2n}{n}}
+	                                                   = \frac{(-1)^{n-1} 2/n}{2...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.109 ...{\binom{1/2}{n} \cdot 4^n}{\binom{2n}{n}}
+	                                                   = \frac{(-1)^{n-1} 2/n}{2...
+	
+	! Extra }, or forgotten $.
+	\frac  #1#2->{\begingroup #1\endgroup \@@over #2}
+	                                                 
+	l.109 ...{\binom{1/2}{n} \cdot 4^n}{\binom{2n}{n}}
+	                                                   = \frac{(-1)^{n-1} 2/n}{2...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.110 
+	      
+	
+	! LaTeX Error: Bad math environment delimiter.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.111 \]
+	        
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.111 \]
+	        
+	! Display math should end with $$.
+	<to be read again> 
+	                   \endgroup 
+	l.111 \]
+	        
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.111 \]
+[RECOVERED - PDF PRODUCED] answer_4473.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.78 Equation: 0x^
+	                  2 + 0xy + 1y^2 + (-4*1)*x - 6y + 9 = 0
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.79
+[RECOVERED - PDF PRODUCED] answer_4974.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.35 ...ays $a^{p-1} \equiv 1 \pmod p$ if $p \nmid
+	                                                   a$.
+[RECOVERED - PDF PRODUCED] answer_5311.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.79 \texttt{current = 1} (2^
+	                             0)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.80 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.80 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.80
+[RECOVERED - PDF PRODUCED] answer_7697.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.64 x=1 or -1: y^
+	                  2 <= 24, y from -4 to 4 (9 points each, total 18)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.65 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.65 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.65 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.66 x=2 or -2: y^
+	                  2 <= 21, y from -4 to 4 (9 points each, total 18)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.67 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.67 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.67 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.68 x=3 or -3: y^
+	                  2 <= 16, y from -4 to 4 (9 points each, total 18)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.69 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.69 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.69 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.70 x=4 or -4: y^
+	                  2 <= 9, y from -3 to 3 (7 points each, total 14)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.71 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.71 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.71 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.72 x=5 or -5: y^
+	                  2 <= 0, y = 0 (1 point each, total 2)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.73 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.73 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.73
+[RECOVERED - PDF PRODUCED] answer_8610.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12
+[RECOVERED - PDF PRODUCED] answer_11212.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.20 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.20 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.20 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.22 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.22 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.22 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.24 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.24 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.24
+[RECOVERED - PDF PRODUCED] answer_11261.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	
+	! LaTeX Error: Unicode character ≈ (U+2248)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.67 \texttt{x = 37/12} ≈
+	                            3.0833
+	
+	! LaTeX Error: Unicode character ≈ (U+2248)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.69 \texttt{y = 260/59} ≈
+	                             4.4067
+	
+	! LaTeX Error: Unicode character ≈ (U+2248)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.71 \texttt{x + y} ≈
+	                        7.4900
+	
+	! LaTeX Error: Unicode character ≈ (U+2248)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.73 \texttt{(x + y) / 2} ≈
+	                              3.7450
+[RECOVERED - PDF PRODUCED] answer_1444.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.16 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.16 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.16 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.18 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.18 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.18
+[RECOVERED - PDF PRODUCED] answer_1573.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.69 Diameter^
+	              2 = $(7-3)^2 + (10-5)^2 = 4^2 + 5^2 = 16 + 25 = 41$.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.69 Diameter^2 = $(7-3)^
+	                         2 + (10-5)^2 = 4^2 + 5^2 = 16 + 25 = 41$.
+[RECOVERED - PDF PRODUCED] answer_2141.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	Overfull \hbox (286.23839pt too wide) in paragraph at lines 118--118
+[RECOVERED - PDF PRODUCED] answer_2253.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.137 ...). Needs color with count >= 4. None. |X^
+	                                                  g| = 0.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.138 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.138 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.138
+[RECOVERED - PDF PRODUCED] answer_2533.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	(/usr/share/texlive/texmf-dist/tex/latex/base/ts1cmtt.fd) [1{/var/lib/texmf/fon
+	ts/map/pdftex/updmap/pdftex.map}]
+	! You can't use a prefix with `end-group character }'.
+	<to be read again> 
+	                   \egroup 
+	l.107 ...raw((-3,11)--(3, 5)\^\^(-3,10)--(3, 4));}
+	                                                   - these are the edges of ...
+	
+	! Extra }, or forgotten \endgroup.
+	<recently read> \egroup 
+	                        
+	l.107 ...raw((-3,11)--(3, 5)\^\^(-3,10)--(3, 4));}
+	                                                   - these are the edges of ...
+	
+	! You can't use a prefix with `end-group character }'.
+	<to be read again> 
+	                   \egroup 
+	l.111 ...w((0, 15)--(3, 12)\^\^(0, 16)--(3, 13));}
+	                                                   - This looks like the top...
+	
+	! Extra }, or forgotten \endgroup.
+	<recently read> \egroup 
+	                        
+	l.111 ...w((0, 15)--(3, 12)\^\^(0, 16)--(3, 13));}
+	                                                   - This looks like the top...
+[TEX ERROR] answer_3066.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_4256.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.139 My code for $n=3$: $m=1$, `two_
+	                                     an = 1 * (3**2 - 1**4) = 8$. $8\%2 == 0...
+[RECOVERED - PDF PRODUCED] answer_4963.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.81 8 = 2^
+	           3
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.82 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.82 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.82 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.83 9 = 3^
+	           2
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.84 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.84 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.84 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.87 LCM = 2^
+	             3 * 3^2 * 5 * 7 = 8 * 9 * 5 * 7 = 72 * 35 = 2520.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.88 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.88 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.88
+[RECOVERED - PDF PRODUCED] answer_5241.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.139 8 (2^
+	           3)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.140 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.140 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.140 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.153 27 (3^
+	            3)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.154 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.154 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.154 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.167 - 8 (2^
+	             3)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.168 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.168 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.168
+[RECOVERED - PDF PRODUCED] answer_5275.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.60 S_
+	       k = (112 * 113 * 225) / 6
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.61 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.61 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.61 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.62 S_
+	       k = (112 * 113 * 225) / 6 = 112 * 113 * 37.5 (incorrect division)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.63 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.63 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.63
+[RECOVERED - PDF PRODUCED] answer_5422.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.17 ...v 1 \pmod{p}$ if $p$ is prime and $p \nmid
+	                                                   a$.
+	! Undefined control sequence.
+	l.44 ..., $a^{10} \equiv 1 \pmod{11}$ for $a \nmid
+	                                                   11$.
+[RECOVERED - PDF PRODUCED] answer_10606.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.33 ... solution if and only if $\gcd(a, m) \nmid
+	                                                   b$. Here $a=8, b=1, m=p$.
+	! Undefined control sequence.
+	l.44 ... solutions, we must have $\gcd(8, p) \nmid
+	                                                   1$.
+[RECOVERED - PDF PRODUCED] answer_805.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.18 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.18 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.18
+[RECOVERED - PDF PRODUCED] answer_2553.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.132 b^
+	        2 + c^2 = 936
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.133
+[RECOVERED - PDF PRODUCED] answer_3758.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.49 So $A = \sum_{n \text{ odd}, 3 \nmid
+	                                          n} \frac{(-1)^{(n-1)/2}}{n^2}$? No...
+	
+	! Undefined control sequence.
+	l.83 $A = \sum_{n \text{ odd}, 3 \nmid
+	                                       n} \frac{(-1)^{(n-1)/2}}{n^2}$.
+[RECOVERED - PDF PRODUCED] answer_4732.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	
+	! LaTeX Error: Unicode character ≡ (U+2261)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.54 \end{verbatim}
+[RECOVERED - PDF PRODUCED] answer_5252.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}] [2] [3] [4]
+	! Undefined control sequence.
+	l.341 Since $3 | k$, we must have $3 \nmid
+	                                           m$.
+	! Undefined control sequence.
+	l.361 Since $37 | k$, we must have $37 \nmid
+	                                             m$.
+[RECOVERED - PDF PRODUCED] answer_5269.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Misplaced alignment tab character &.
+	l.183     From (1) &
+	                     (2): $N = 5(5j_2 - 3) - 4 - j_2 = 25j_2 - 15 - 4 - j_2 ...
+[RECOVERED - PDF PRODUCED] answer_8749.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.16 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.16 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.16 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.20 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.20 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.20 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.36 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.36 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.36 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.38 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.38 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.38 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.40 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.40 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.40
+[TEX ERROR] answer_10275.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_10624.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}] [2]
+	Overfull \hbox (128.73976pt too wide) in paragraph at lines 161--161
+[RECOVERED - PDF PRODUCED] answer_11290.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.21 ...*   A five-digit number has 5 positions: _
+	                                                   _ _ _ _
+	! Missing { inserted.
+	<to be read again> 
+	                   _
+	l.21 ...  A five-digit number has 5 positions: _ _
+	                                                   _ _ _
+	! Missing { inserted.
+	<to be read again> 
+	                   _
+	l.21 ...A five-digit number has 5 positions: _ _ _
+	                                                   _ _
+	! Missing { inserted.
+	<to be read again> 
+	                   _
+	l.21 ...five-digit number has 5 positions: _ _ _ _
+	                                                   _
+	! Missing { inserted.
+	<to be read again> 
+	                   _
+	l.21 ...ve-digit number has 5 positions: _ _ _ _ _
+	                                                  
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.22 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.22 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.22 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.22 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.22 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.22 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.22
+[RECOVERED - PDF PRODUCED] answer_1041.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.11 ...+ kx + 36 = 0$ (based on the asy code: "x^
+	                                                  2 +" and "x+36=0" but the ...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.11 ...on the right, the label on the left is $x^
+	                                                  2+$. Wait, looking at the ...
+	
+	
+	Overfull \hbox (168.08733pt too wide) in paragraph at lines 10--12
+	\OT1/cmr/m/it/10 * The equa-tion is $\OML/cmm/m/it/10 x[] \OT1/cmr/m/n/10 + \OM
+	L/cmm/m/it/10 kx \OT1/cmr/m/n/10 + 36 = 0$ \OT1/cmr/m/it/10 (based on the asy c
+	ode: "x$[] \OT1/cmr/m/n/10 + "\OML/cmm/m/it/10 and\OT1/cmr/m/n/10 "\OML/cmm/m/i
+	t/10 x \OT1/cmr/m/n/10 + 36 = 0"\OML/cmm/m/it/10 butthelabelis$\OT1/cmr/m/it/10
+	 x+36=0$\OML/cmm/m/it/10 ontheright; thelabelontheleftis$\OT1/cmr/m/it/10 x$[]\
+	OT1/cmr/m/n/10 +$\OT1/cmr/m/it/10 .
+	(/usr/share/texlive/texmf-dist/tex/latex/base/ts1cmtt.fd)
+	
+	LaTeX Font Warning: Font shape `OMS/cmtt/m/it' undefined
+	(Font)              using `OMS/cmsy/m/n' instead
+	(Font)              for symbol `textbraceleft' on input line 13.
+	
+	
+	Overfull \hbox (38.7966pt too wide) in paragraph at lines 13--14
+[RECOVERED - PDF PRODUCED] answer_7701.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Misplaced alignment tab character &.
+	l.25     *   Intersection 1 (Line 1 &
+	                                      Line 2): $\frac{2}{3}x + 5 = 0 \implie...
+	
+	! Misplaced alignment tab character &.
+	l.27     *   Intersection 2 (Line 1 &
+	                                      Line 3): $x=k, y = \frac{2}{3}k + 5$.
+	! Misplaced alignment tab character &.
+	l.29     *   Intersection 3 (Line 2 &
+	                                      Line 3): $x=k, y = 0$.
+	
+	Overfull \hbox (97.24004pt too wide) in paragraph at lines 96--96
+[RECOVERED - PDF PRODUCED] answer_8211.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.24 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.24 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.24 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.45 
+	     
+	
+	Overfull \hbox (242.85753pt too wide) in paragraph at lines 44--45
+	\OT1/cmr/m/n/10 Key idea: Cal-cu-late the max-i-mum tax for each bracket se-que
+	n-tially un-til the to-tal tax reaches $10\OML/cmm/m/it/10 ; \OT1/cmr/m/n/10 00
+	0\OML/cmm/m/it/10 :Then; solvefortheremainingincomeinthefinalrelevantbracket:$
+[RECOVERED - PDF PRODUCED] answer_8368.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Misplaced alignment tab character &.
+	l.109     Case 3 &
+	                   4: Hyperbolas.
+[RECOVERED - PDF PRODUCED] answer_10612.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	
+	! LaTeX Error: Command \end{quote} invalid in math mode.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.26 \end{quote}
+	                Key idea: Use Python to find the modular inverse $n$ of 2 mo...
+	
+	
+	! LaTeX Error: Something's wrong--perhaps a missing \item.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.26 \end{quote}
+	                Key idea: Use Python to find the modular inverse $n$ of 2 mo...
+	
+	
+	! LaTeX Error: Something's wrong--perhaps a missing \item.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.26 \end{quote}
+	                Key idea: Use Python to find the modular inverse $n$ of 2 mo...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.26 \end{quote}
+	                Key idea: Use Python to find the modular inverse $n$ of 2 mo...
+[RECOVERED - PDF PRODUCED] answer_11150.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.22 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.22 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.22
+[RECOVERED - PDF PRODUCED] answer_12368.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.118 Final Answer is (3, 11\pi
+	                               /8, 4\pi/5).
+	
+	! LaTeX Error: Command \end{quote} invalid in math mode.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.119 \end{quote}
+	                 The calculated spherical coordinates for the point diametri...
+	
+	
+	! LaTeX Error: Something's wrong--perhaps a missing \item.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.119 \end{quote}
+	                 The calculated spherical coordinates for the point diametri...
+	
+	
+	! LaTeX Error: Something's wrong--perhaps a missing \item.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.119 \end{quote}
+	                 The calculated spherical coordinates for the point diametri...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.119 \end{quote}
+	                 The calculated spherical coordinates for the point diametri...
+[RECOVERED - PDF PRODUCED] answer_1022.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.49 ...Stop if value becomes too large (e.g., 10^
+	                                                  10) to prevent infinite gr...
+	
+	
+	! LaTeX Error: Command \end{quote} invalid in math mode.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.50 \end{quote}
+	                Key idea: Simulate the sequence $f^{(k)}(n)$ for each $n \in...
+	
+	
+	! LaTeX Error: Something's wrong--perhaps a missing \item.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.50 \end{quote}
+	                Key idea: Simulate the sequence $f^{(k)}(n)$ for each $n \in...
+	
+	
+	! LaTeX Error: Something's wrong--perhaps a missing \item.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.50 \end{quote}
+	                Key idea: Simulate the sequence $f^{(k)}(n)$ for each $n \in...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.50 \end{quote}
+	                Key idea: Simulate the sequence $f^{(k)}(n)$ for each $n \in...
+[RECOVERED - PDF PRODUCED] answer_1710.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12 
+	     
+	
+	! LaTeX Error: Unicode character ≥ (U+2265)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.17     *   Goal: Total amount (A) ≥
+	                                        2 * P = $20
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.18 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.18 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.18 
+	     
+	
+	Overfull \hbox (244.23875pt too wide) in paragraph at lines 77--77
+[RECOVERED - PDF PRODUCED] answer_2156.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.14 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.14 
+	     
+	
+	Overfull \hbox (17.35942pt too wide) in paragraph at lines 13--14
+[RECOVERED - PDF PRODUCED] answer_3116.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.47         - (13, 27): $13 + 27 = 40 \ngtr
+	                                             41$ (False)
+[RECOVERED - PDF PRODUCED] answer_3133.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	
+	! LaTeX Error: Unicode character π (U+03C0)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.113 ... options are (A) 2, (B) 4, (C) 6, (D) 6π
+	                                                  , (E) 8.
+[RECOVERED - PDF PRODUCED] answer_5323.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.17     *   $n \nmid
+	                      m$
+	! Undefined control sequence.
+	l.29     *   $n \nmid
+	                      m$ means there is at least one $i$ such that $a_i > b_i$.
+	
+	! Undefined control sequence.
+	l.47 ... $p$ such that $p^2 \mid n$ but $p^2 \nmid
+	                                                   m$.
+	! Undefined control sequence.
+	l.49     *   Wait, $n \nmid
+	                            m$ doesn't necessarily mean $p^2 \mid n$. It jus...
+	
+	! Undefined control sequence.
+	l.53     *   $n \nmid
+	                      m$ means there exists $i$ such that $a_i > b_i$.
+	! Undefined control sequence.
+	l.73         *   If $m=9$, $n=4$, $n \nmid
+	                                           m$, $\gcd(13, 210)=1$. Check $n^n...
+	
+	! Undefined control sequence.
+	l.77         *   If $m=14$, $n=4$, $n \nmid
+	                                            m$, $m+n=18$ (fails).
+	! Undefined control sequence.
+	l.85 ...$m=8 \implies n|m$. $m=10 \implies n \nmid
+	                                                   m, m+n=14$ (div by 2). $m...
+	
+	! Undefined control sequence.
+	l.85 ...m=12 \implies n|m$. $m=14 \implies n \nmid
+	                                                   m, m+n=18$ (div by 2).
+	! Undefined control sequence.
+	l.87         *   $m=18 \implies n \nmid
+	                                        m, m+n=22$ (div by 2).
+[RECOVERED - PDF PRODUCED] answer_5472.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.31 ...25\}$ except $k$ and $k+1$, *and* $k \nmid
+	                                                   n$ and $(k+1) \nmid n$.
+	! Undefined control sequence.
+	l.31 ... $k+1$, *and* $k \nmid n$ and $(k+1) \nmid
+	                                                   n$.
+	! Undefined control sequence.
+	l.37     *   Requirement: $k \nmid
+	                                   n$ and $(k+1) \nmid n$.
+	! Undefined control sequence.
+	l.37 ... Requirement: $k \nmid n$ and $(k+1) \nmid
+	                                                   n$.
+	! Undefined control sequence.
+	l.55 ... \setminus \{k, k+1\})$, check if $k \nmid
+	                                                   n_k$ and $(k+1) \nmid n_k...
+	
+	! Undefined control sequence.
+	l.55 ...$, check if $k \nmid n_k$ and $(k+1) \nmid
+	                                                   n_k$. If so, $n_k$ is a c...
+[RECOVERED - PDF PRODUCED] answer_5583.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	Overfull \hbox (265.23857pt too wide) in paragraph at lines 60--60
+[RECOVERED - PDF PRODUCED] answer_5693.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.28 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.28 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.28 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.31         LCM = 2^
+	                     2 * 5 * 11 = 220.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.32 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.32 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.32
+[RECOVERED - PDF PRODUCED] answer_6065.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	(build_llm_answers_files/build_thread_12/answer_6065.aux) )
+	(see the transcript file for additional information)</usr/share/texlive/texmf-d
+	ist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fo
+	nts/type1/public/amsfonts/cm/cmbxti10.pfb></usr/share/texlive/texmf-dist/fonts/
+	type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
+	ublic/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
+	amsfonts/cm/cmtt10.pfb>
+[TEX ERROR] answer_6899.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_7068.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}] [2] [3]
+	Runaway argument?
+	 
+	! Paragraph ended before \align* was complete.
+	<to be read again> 
+	                   \par 
+	l.278 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.278 
+	      
+	! Missing \endgroup inserted.
+	<inserted text> 
+	                \endgroup 
+	l.278 
+	      
+	! Display math should end with $$.
+	<to be read again> 
+	                   \tex_par:D 
+	l.278 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.279 \alpha
+	             &\equiv \gamma + \delta \pmod \pi \\
+	! Misplaced alignment tab character &.
+	l.279 \alpha &
+	              \equiv \gamma + \delta \pmod \pi \\
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.280 
+	      
+	
+	Underfull \hbox (badness 10000) in paragraph at lines 279--280
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.281 \beta
+	            &\equiv \delta + \alpha \pmod \pi \\
+	! Misplaced alignment tab character &.
+	l.281 \beta &
+	             \equiv \delta + \alpha \pmod \pi \\
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.282 
+	      
+	
+	Underfull \hbox (badness 10000) in paragraph at lines 281--282
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.283 \gamma
+	             &\equiv \alpha + \beta \pmod \pi \\
+	! Misplaced alignment tab character &.
+	l.283 \gamma &
+	              \equiv \alpha + \beta \pmod \pi \\
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.284 
+	      
+	
+	Underfull \hbox (badness 10000) in paragraph at lines 283--284
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.285 \delta
+	             &\equiv \beta + \gamma \pmod \pi
+	! Misplaced alignment tab character &.
+	l.285 \delta &
+	              \equiv \beta + \gamma \pmod \pi
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.286 
+	      
+	! Misplaced \cr.
+	\math@cr@@@ ->\cr 
+	                  
+	l.287 \end{align*}
+	                  
+	! Misplaced \noalign.
+	\math@cr@@ ... \iffalse }\fi \math@cr@@@ \noalign 
+	                                                  {\vskip #1\relax }
+	l.287 \end{align*}
+	                  
+	! Misplaced \noalign.
+	\black@ #1->\noalign 
+	                     {\ifdim #1>\displaywidth \dimen@ \prevdepth \nointerlin...
+	l.287 \end{align*}
+	                  
+	! Extra }, or forgotten \endgroup.
+	\endalign ->\math@cr \black@ \totwidth@ \egroup 
+	                                                \ifingather@ \restorealignst...
+	l.287 \end{align*}
+	                  
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.287 \end{align*}
+	                  
+	! Display math should end with $$.
+	<to be read again> 
+	                   \endgroup 
+	l.287 \end{align*}
+	                  
+	
+	Overfull \hbox (33.45584pt too wide) in paragraph at lines 303--304
+[RECOVERED - PDF PRODUCED] answer_8299.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.22 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.22 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.22 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.78 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.78 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.78
+[RECOVERED - PDF PRODUCED] answer_8829.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.30 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.30 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.30 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.31     *   Result = 1 - (3/4)^
+	                                5.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.32 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.32 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.32 
+	     
+	
+	Overfull \hbox (265.23857pt too wide) in paragraph at lines 61--61
+[RECOVERED - PDF PRODUCED] answer_9470.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	Overfull \hbox (0.30698pt too wide) in paragraph at lines 31--32
+[RECOVERED - PDF PRODUCED] answer_10963.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.21 ...m: $a^{p-1} \equiv 1 \pmod{p}$ if $p \nmid
+	                                                   a$. Here $p=7$, so $a^6 \...
+[RECOVERED - PDF PRODUCED] answer_11657.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! You can't use a prefix with `end-group character }'.
+	<to be read again> 
+	                   \egroup 
+	l.31 ...-(8,0)--(10,2*sqrt(3))--cycle,gray(0.7));}
+	                                                  .
+	! Extra }, or forgotten \endgroup.
+	<recently read> \egroup 
+	                        
+	l.31 ...-(8,0)--(10,2*sqrt(3))--cycle,gray(0.7));}
+	                                                  .
+	
+	Overfull \hbox (39.47919pt too wide) in paragraph at lines 31--32
+[RECOVERED - PDF PRODUCED] answer_12346.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.69     *   Den^
+	                 2 $= 3 + 2(\cos \alpha + \cos 3\alpha + \cos 2\alpha)$.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.69     *   Den^2 $= 3 + 2(\cos
+	                                 \alpha + \cos 3\alpha + \cos 2\alpha)$.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.77     *   Den^
+	                 2 $= 3 + 2(-1/2) = 2$.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.78 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.78 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.78
+[RECOVERED - PDF PRODUCED] answer_1016.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	
+	! LaTeX Error: Unicode character ≈ (U+2248)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.98 (1.025)**20 ≈
+	                     1.63861644
+	
+	! LaTeX Error: Unicode character ≈ (U+2248)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.100 B5 ≈
+	             16386.16
+	
+	! LaTeX Error: Unicode character ≈ (U+2248)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.106 B10 = 8193.08 * (1.025)**20 ≈
+	                                      8193.08 * 1.63861644 ≈ 13425.32
+	
+	! LaTeX Error: Unicode character ≈ (U+2248)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.106 ... (1.025)**20 ≈ 8193.08 * 1.63861644 ≈
+	                                                   13425.32
+[RECOVERED - PDF PRODUCED] answer_3011.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}] [2]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.155 ...e relatively prime (69 = 3 * 23, 100 = 2^
+	                                                  2 * 5^2).
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.156 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.156 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.156
+[RECOVERED - PDF PRODUCED] answer_3113.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.74 (B) 18/pi^
+	               2
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.75 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.75 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.75 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.76 (C) 9/pi^
+	              2(sqrt(3)-1)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.77 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.77 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.77 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.78 (D) 9/pi^
+	              2(sqrt(3)-1) [Duplicate of C]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.79 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.79 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.79 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.80 (E) 9/pi^
+	              2(sqrt(3)+3)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.81 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.81 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.81
+[TEX ERROR] answer_3129.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_6436.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.14 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.14 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.14 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.16 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.16 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.16 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.64 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.64 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.64
+[RECOVERED - PDF PRODUCED] answer_8817.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Double subscript.
+	l.33 ... available slots for the crocodiles: _ X _
+	                                                   X _ X _ (where X are the ...
+	
+	! Double subscript.
+	l.33 ...ilable slots for the crocodiles: _ X _ X _
+	                                                   X _ (where X are the non-...
+	
+	! Double subscript.
+	l.33 ...le slots for the crocodiles: _ X _ X _ X _
+	                                                   (where X are the non-croc...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.34 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.34 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.34 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.49     *   Slots: _
+	                      F _ S _ S _ (4 slots).
+	! Double subscript.
+	l.49     *   Slots: _ F _
+	                          S _ S _ (4 slots).
+	! Double subscript.
+	l.49     *   Slots: _ F _ S _
+	                              S _ (4 slots).
+	! Double subscript.
+	l.49     *   Slots: _ F _ S _ S _
+	                                  (4 slots).
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.50 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.50 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.50 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.69     *   Gaps: _
+	                     N _ N _ N _ (4 gaps).
+	! Double subscript.
+	l.69     *   Gaps: _ N _
+	                         N _ N _ (4 gaps).
+	! Double subscript.
+	l.69     *   Gaps: _ N _ N _
+	                             N _ (4 gaps).
+	! Double subscript.
+	l.69     *   Gaps: _ N _ N _ N _
+	                                 (4 gaps).
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.70 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.70 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.70
+[TEX ERROR] answer_9456.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_11105.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [2]
+	(build_llm_answers_files/build_thread_9/answer_11105.aux) )
+	(see the transcript file for additional information)</usr/share/texlive/texmf-d
+	ist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fo
+	nts/type1/public/amsfonts/cm/cmbxti10.pfb></usr/share/texlive/texmf-dist/fonts/
+	type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/
+	public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
+	amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts
+	/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cm
+	ti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.p
+	fb>
+[RECOVERED - PDF PRODUCED] answer_11887.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [2]
+	(build_llm_answers_files/build_thread_9/answer_11887.aux) )
+	(see the transcript file for additional information)</usr/share/texlive/texmf-d
+	ist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fo
+	nts/type1/public/amsfonts/cm/cmbxti10.pfb></usr/share/texlive/texmf-dist/fonts/
+	type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/
+	public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
+	amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+	ts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/c
+	mti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.
+	pfb>
+[RECOVERED - PDF PRODUCED] answer_12414.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	Overfull \hbox (70.99026pt too wide) in paragraph at lines 85--85
+[RECOVERED - PDF PRODUCED] answer_853.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.20 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.20 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.20
+[RECOVERED - PDF PRODUCED] answer_1844.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.74 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.74 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.74
+[RECOVERED - PDF PRODUCED] answer_2368.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.39 ...e toy... the one that costs $1.75". So $T_
+	                                                  7 = 1.75$.
+	[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
+	c/dvips/cm-super/cm-super-ts1.enc}] [2]
+	Overfull \hbox (0.58652pt too wide) in paragraph at lines 185--186
+[RECOVERED - PDF PRODUCED] answer_5358.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.30 ...iv 1 \pmod{p}$ for a prime $p$ if $a \nmid
+	                                                   p$. Here $p=17$, so $9^{1...
+[RECOVERED - PDF PRODUCED] answer_5869.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.22 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.22 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.22
+[RECOVERED - PDF PRODUCED] answer_5919.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.18 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.18 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.18 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.47
+[RECOVERED - PDF PRODUCED] answer_7907.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12
+[RECOVERED - PDF PRODUCED] answer_8605.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.14 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.14 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.14 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.16 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.16 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.16 
+	     
+	[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
+	c/dvips/cm-super/cm-super-ts1.enc}]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.110 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.110 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.110 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.116 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.116 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.116 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.122 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.122 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.122 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.124 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.124 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.124 
+	      
+	
+	! LaTeX Error: Command \end{quote} invalid in math mode.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.126 \end{quote}
+	                 The optimal price of the smartphone that maximizes revenue ...
+	
+	
+	! LaTeX Error: Something's wrong--perhaps a missing \item.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.126 \end{quote}
+	                 The optimal price of the smartphone that maximizes revenue ...
+	
+	
+	! LaTeX Error: Something's wrong--perhaps a missing \item.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.126 \end{quote}
+	                 The optimal price of the smartphone that maximizes revenue ...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.126 \end{quote}
+	                 The optimal price of the smartphone that maximizes revenue ...
+[RECOVERED - PDF PRODUCED] answer_9209.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	Overfull \hbox (71.28784pt too wide) in paragraph at lines 41--42
+[RECOVERED - PDF PRODUCED] answer_11731.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.18 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.18 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.18 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.31     *   Hour chimes: 8 + hour_
+	                                   value.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.32 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.32 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.32
+[RECOVERED - PDF PRODUCED] answer_11909.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.26 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.26 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.26 
+	     
+	
+	Overfull \hbox (265.23857pt too wide) in paragraph at lines 56--56
+[RECOVERED - PDF PRODUCED] answer_1487.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.20 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.20 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.20 
+	     
+	
+	Overfull \hbox (18.49072pt too wide) in paragraph at lines 66--66
+[RECOVERED - PDF PRODUCED] answer_2132.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}] [2] [3]
+	
+	! LaTeX Error: Unicode character ∩ (U+2229)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.276 |A ∩
+	             B|: (1,4) and (1,5) cannot both occur as adjacent pairs because...
+	
+	
+	! LaTeX Error: Unicode character ∩ (U+2229)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.276 ... 1 can only have one successor. So |A ∩
+	                                                   B| = 0.
+	
+	! LaTeX Error: Unicode character ∩ (U+2229)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.278 Similarly, |B ∩
+	                        C| = 0 because 5 cannot be both a successor of 1 and...
+	
+	
+	! LaTeX Error: Unicode character ∩ (U+2229)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.278 ... can only have one predecessor. So |B ∩
+	                                                   C| = 0.
+	
+	! LaTeX Error: Unicode character ∩ (U+2229)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.280 |A ∩
+	             C|: (1,4) and (2,5).
+[RECOVERED - PDF PRODUCED] answer_2184.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! You can't use `macro parameter character #' in horizontal mode.
+	l.126 ...r the number of orders in which bowlers #
+	                                                  1 through #5 can receive t...
+	
+	! You can't use `macro parameter character #' in horizontal mode.
+	l.126 ...r of orders in which bowlers #1 through #
+	                                                  5 can receive the prizes.
+	! You can't use `macro parameter character #' in horizontal mode.
+	l.134 - Game 1: #
+	                 5 vs #4 $\rightarrow$ Loser (5th), Winner continues. (2 pos...
+	
+	! You can't use `macro parameter character #' in horizontal mode.
+	l.134 - Game 1: #5 vs #
+	                       4 $\rightarrow$ Loser (5th), Winner continues. (2 pos...
+	
+	! You can't use `macro parameter character #' in horizontal mode.
+	l.136 - Game 2: (W1) vs #
+	                         3 $\rightarrow$ Loser (4th), Winner continues. (2 p...
+	
+	! You can't use `macro parameter character #' in horizontal mode.
+	l.138 - Game 3: (W2) vs #
+	                         2 $\rightarrow$ Loser (3rd), Winner continues. (2 p...
+	
+	! You can't use `macro parameter character #' in horizontal mode.
+	l.140 - Game 4: (W3) vs #
+	                         1 $\rightarrow$ Loser (2nd), Winner (1st). (2 possi...
+[RECOVERED - PDF PRODUCED] answer_4935.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.70 ...tion for no solution is $\gcd(18, p) \nmid
+	                                                   1$, which means $\gcd(18,...
+[RECOVERED - PDF PRODUCED] answer_5092.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.15 ... find the number of $n$ such that $n \nmid
+	                                                   g(n)$ for $2 \le n \le 50$.
+	! Undefined control sequence.
+	l.37 ... $k=2$, $n$ is prime. $g(n) = 1$. $n \nmid
+	                                                   1$.
+	! Undefined control sequence.
+	l.39 ...ivisors are $1, p$. $g(n) = p$. $p^2 \nmid
+	                                                   p$.
+[RECOVERED - PDF PRODUCED] answer_5301.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Undefined control sequence.
+	l.123 ...mod{67}$ because 67 is prime and $2 \nmid
+	                                                   67$.
+[RECOVERED - PDF PRODUCED] answer_5449.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.62 1050 = 10 * 105 = 2 * 5 * 5 * 21 = 2 * 3 * 5^
+	                                                  2 * 7.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.63 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.63 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.63
+[RECOVERED - PDF PRODUCED] answer_5560.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}] [2]
+	(build_llm_answers_files/build_thread_6/answer_5560.aux) )
+	(see the transcript file for additional information)</usr/share/texlive/texmf-d
+	ist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fo
+	nts/type1/public/amsfonts/cm/cmbxti10.pfb></usr/share/texlive/texmf-dist/fonts/
+	type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/
+	public/amsfonts/cm/cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
+	amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
+	s/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/c
+	mti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.
+	pfb>
+[RECOVERED - PDF PRODUCED] answer_6137.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.107
+[RECOVERED - PDF PRODUCED] answer_11549.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.14 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.14 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.14
+[RECOVERED - PDF PRODUCED] answer_5781.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	Overfull \hbox (34.24059pt too wide) in paragraph at lines 85--85
+[RECOVERED - PDF PRODUCED] answer_6158.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.26 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.26 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.26 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.27 ...    *   A=(12,0), B=(0,9) => AB = sqrt(12^
+	                                                  2 + 9^2) = sqrt(144+81) = ...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.28 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.28 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.28 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.37     *   Area of triangle ABC = 0.5 * |x_
+	                                             A(y_B - y_C) + x_B(y_C - y_A) +...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.38 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.38 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.38 
+	     
+	[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
+	c/dvips/cm-super/cm-super-ts1.enc}] [2]
+	(build_llm_answers_files/build_thread_11/answer_6158.aux) )
+	(see the transcript file for additional information)</usr/share/texlive/texmf-d
+	ist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fo
+	nts/type1/public/amsfonts/cm/cmbxti10.pfb></usr/share/texlive/texmf-dist/fonts/
+	type1/public/amsfonts/cm/cmitt10.pfb></usr/share/texlive/texmf-dist/fonts/type1
+	/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+	c/amsfonts/cm/cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+	nts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+	cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.p
+	fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></us
+	r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/shar
+	e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texl
+	ive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texmf
+	/fonts/type1/public/cm-super/sfti1000.pfb>
+[RECOVERED - PDF PRODUCED] answer_6631.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.68 Area = S^
+	              2 + 8 * T^2 = 3^2 + 8 * 1^2 = 9 + 8 = 17.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.69 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.69 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.69
+[TEX ERROR] answer_9995.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_11564.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	Overfull \hbox (265.23857pt too wide) in paragraph at lines 90--90
+[RECOVERED - PDF PRODUCED] answer_908.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.65     n=1: S_
+	                1=1, 6n=6. 1|6 True.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.66 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.66 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.66 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.67     n=2: S_
+	                2=3, 6n=12. 3|12 True.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.68 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.68 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.68 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.69     n=3: S_
+	                3=6, 6n=18. 6|18 True.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.70 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.70 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.70 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.71     n=5: S_
+	                5=15, 6n=30. 15|30 True.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.72 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.72 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.72 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.73     n=11: S_
+	                 11=66, 6n=66. 66|66 True.
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.74 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.74 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.74
+[GENERAL ERROR] answer_6439.tex
+	'utf-8' codec can't decode byte 0xb3 in position 16112: invalid start byte
+[RECOVERED - PDF PRODUCED] answer_1172.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	
+	LaTeX Font Warning: Font shape `OMS/cmtt/m/it' undefined
+	(Font)              using `OMS/cmsy/m/n' instead
+	(Font)              for symbol `textbraceleft' on input line 73.
+[RECOVERED - PDF PRODUCED] answer_2128.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.141 - DP state: (x, y, last_
+	                              move)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.142 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.142 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.142
+[RECOVERED - PDF PRODUCED] answer_2786.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	
+	! LaTeX Error: Unicode character √ (U+221A)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.47 ... (24*cos(60°), 24*sin(60°)) = (12, 12√
+	                                                  3).
+	
+	! LaTeX Error: Unicode character √ (U+221A)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.85 ...he positions. D(0,0), A(24,0), C(12, 12√
+	                                                  3).
+	
+	! LaTeX Error: Unicode character √ (U+221A)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.91 ...e AC: passes through (24,0) and (12, 12√
+	                                                  3).
+	[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
+	c/dvips/cm-super/cm-super-ts1.enc}]
+	
+	! LaTeX Error: Unicode character √ (U+221A)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.111     *   X = midpoint of BC. B(18 + 2.5√
+	                                               3, 6√3 + 2.5), C(12, 12√3).
+	
+	! LaTeX Error: Unicode character √ (U+221A)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.111 ... X = midpoint of BC. B(18 + 2.5√3, 6√
+	                                                  3 + 2.5), C(12, 12√3).
+	
+	! LaTeX Error: Unicode character √ (U+221A)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.111 ...B(18 + 2.5√3, 6√3 + 2.5), C(12, 12√
+	                                                  3).
+[RECOVERED - PDF PRODUCED] answer_3088.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Misplaced alignment tab character &.
+	l.127 ... Adjacent sides: 8 combinations (Side 1 &
+	                                                   2, 2 & 1, 2 & 3, 3 & 2, 3...
+	
+	! Misplaced alignment tab character &.
+	l.127 ...nt sides: 8 combinations (Side 1 & 2, 2 &
+	                                                   1, 2 & 3, 3 & 2, 3 & 4, 4...
+	
+	! Misplaced alignment tab character &.
+	l.127 ...s: 8 combinations (Side 1 & 2, 2 & 1, 2 &
+	                                                   3, 3 & 2, 3 & 4, 4 & 3, 4...
+	
+	! Misplaced alignment tab character &.
+	l.127 ...mbinations (Side 1 & 2, 2 & 1, 2 & 3, 3 &
+	                                                   2, 3 & 4, 4 & 3, 4 & 1, 1...
+	
+	! Misplaced alignment tab character &.
+	l.127 ...ons (Side 1 & 2, 2 & 1, 2 & 3, 3 & 2, 3 &
+	                                                   4, 4 & 3, 4 & 1, 1 & 4).
+	! Misplaced alignment tab character &.
+	l.127 ...de 1 & 2, 2 & 1, 2 & 3, 3 & 2, 3 & 4, 4 &
+	                                                   3, 4 & 1, 1 & 4).
+	! Misplaced alignment tab character &.
+	l.127 ...2, 2 & 1, 2 & 3, 3 & 2, 3 & 4, 4 & 3, 4 &
+	                                                   1, 1 & 4).
+	! Misplaced alignment tab character &.
+	l.127 ...1, 2 & 3, 3 & 2, 3 & 4, 4 & 3, 4 & 1, 1 &
+	                                                   4).
+[RECOVERED - PDF PRODUCED] answer_5609.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12 
+	     
+	
+	LaTeX Font Warning: Font shape `OMS/cmtt/m/it' undefined
+	(Font)              using `OMS/cmsy/m/n' instead
+	(Font)              for symbol `textbraceleft' on input line 72.
+[RECOVERED - PDF PRODUCED] answer_6113.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	Overfull \hbox (16.55547pt too wide) in paragraph at lines 96--97
+[RECOVERED - PDF PRODUCED] answer_6387.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.18 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.18 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.18
+[RECOVERED - PDF PRODUCED] answer_9338.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	Overfull \hbox (2.74086pt too wide) in paragraph at lines 185--185
+[RECOVERED - PDF PRODUCED] answer_11075.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.66 ...es 9 \not\equiv 1 \pmod m \implies m \nmid
+	                                                   8$.
+	
+	Overfull \hbox (44.7405pt too wide) in paragraph at lines 94--94
+[RECOVERED - PDF PRODUCED] answer_11680.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.26 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.26 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.26
+[RECOVERED - PDF PRODUCED] answer_1805.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.49 ... common factors (51 = 3 * 17; 650 = 2 * 5^
+	                                                  2 * 13).
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.50 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.50 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.50 
+	     
+	
+	Overfull \hbox (265.23857pt too wide) in paragraph at lines 89--89
+[RECOVERED - PDF PRODUCED] answer_2272.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Misplaced alignment tab character &.
+	l.33 ...ributing plants into 4 boxes, but boxes 1&
+	                                                  2 are indistinguishable (w...
+	
+	! Misplaced alignment tab character &.
+	l.33 ...are indistinguishable (white) and boxes 3&
+	                                                  4 are indistinguishable (r...
+[TEX ERROR] answer_3072.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_4603.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}] [2] [3]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.255 Invalid patterns: OO_
+	                            (3), _OO (3). Intersection OOO (1). Union: $3+3-...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.256 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.256 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.256
+[TEX ERROR] answer_5299.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_6019.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	Overfull \hbox (364.9877pt too wide) in paragraph at lines 200--200
+[RECOVERED - PDF PRODUCED] answer_8693.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	
+	! LaTeX Error: Unicode character ∩ (U+2229)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.80 \end{verbatim}
+[TEX ERROR] answer_9554.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_11324.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.22 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.22 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.22 
+	     
+	
+	Overfull \hbox (265.23857pt too wide) in paragraph at lines 61--61
+[TEX ERROR] answer_12306.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_2083.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}] [2] [3] [4]
+	! You can't use `macro parameter character #' in vertical mode.
+	l.366 #
+	       ## Key Idea
+	! You can't use `macro parameter character #' in vertical mode.
+	l.366 ##
+	        # Key Idea
+	! You can't use `macro parameter character #' in vertical mode.
+	l.366 ###
+	          Key Idea
+	! You can't use `macro parameter character #' in vertical mode.
+	l.380 #
+	       ## Reasoning
+	! You can't use `macro parameter character #' in vertical mode.
+	l.380 ##
+	        # Reasoning
+	! You can't use `macro parameter character #' in vertical mode.
+	l.380 ###
+	          Reasoning
+[RECOVERED - PDF PRODUCED] answer_2235.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.122 - HHHHHxx: 2^
+	                   2 = 4 patterns (HHHHHTT, HHHHHTH, HHHHHHT, HHHHHHH)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.123 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.123 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.123 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.124 - THHHHHx: 2^
+	                   1 = 2 patterns (THHHHHT, THHHHHH)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.125 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.125 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.125 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.126 - xTHHHHH: 2^
+	                   1 = 2 patterns (TTHHHHH, HTHHHHH)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.127 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.127 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.127
+[RECOVERED - PDF PRODUCED] answer_3059.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	<recently read> \overarc 
+	                         
+	l.15     *   $\overarc
+	                      {AB} = 120^\circ$.
+	! Undefined control sequence.
+	<recently read> \overarc 
+	                         
+	l.29     *   Wait, $\overarc
+	                            {AB} = 120^\circ$. If $A = (-3, 3\sqrt{3}, 0)$ a...
+[RECOVERED - PDF PRODUCED] answer_3190.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.324 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.324 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.324 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.341 y_
+	        i x_{i+1}:
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.342 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.342 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.342
+[RECOVERED - PDF PRODUCED] answer_3333.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Misplaced alignment tab character &.
+	l.37         *   Sector 2 &
+	                            3: At the two adjacent vertices $V_1$ and $V_2$....
+	
+	! Misplaced alignment tab character &.
+	l.61             - Area 2 &
+	                            3: $2 \cdot \frac{60}{360} \pi (1^2) = 2 \cdot \...
+[RECOVERED - PDF PRODUCED] answer_5318.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.29 ...$2019^{p-1} \equiv 1 \pmod{p}$ if $p \nmid
+	                                                   2019$.
+[RECOVERED - PDF PRODUCED] answer_6778.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.152 
+	      
+	! Display math should end with $$.
+	<to be read again> 
+	                   \tex_par:D 
+	l.152 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.153 c = \frac{18 - 2i\sqrt{3}}{\sqrt{3} + 3i}
+	                                                = \frac{(18 - 2i\sqrt{3})(\s...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.153 c = \frac{18 - 2i\sqrt{3}}{\sqrt{3} + 3i}
+	                                                = \frac{(18 - 2i\sqrt{3})(\s...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.153 c = \frac{18 - 2i\sqrt{3}}{\sqrt{3} + 3i}
+	                                                = \frac{(18 - 2i\sqrt{3})(\s...
+	
+	! Extra }, or forgotten $.
+	\frac  #1#2->{\begingroup #1\endgroup \@@over #2}
+	                                                 
+	l.153 c = \frac{18 - 2i\sqrt{3}}{\sqrt{3} + 3i}
+	                                                = \frac{(18 - 2i\sqrt{3})(\s...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.154 
+	      
+	
+	! LaTeX Error: Bad math environment delimiter.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.155 \]
+	        
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.155 \]
+	        
+	! Display math should end with $$.
+	<to be read again> 
+	                   \endgroup 
+	l.155 \]
+	        
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.155 \]
+[RECOVERED - PDF PRODUCED] answer_7045.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.174 ...201}}{3528} = \frac{-1225 \pm 3262.6...}$
+	                                                  
+	! Too many }'s.
+	\frac  #1#2->{\begingroup #1\endgroup \@@over #2}
+	                                                 
+	l.174 ...201}}{3528} = \frac{-1225 \pm 3262.6...}$
+[RECOVERED - PDF PRODUCED] answer_10806.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12
+[RECOVERED - PDF PRODUCED] answer_423.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12 
+	     
+	
+	Overfull \hbox (259.98862pt too wide) in paragraph at lines 70--70
+[RECOVERED - PDF PRODUCED] answer_4819.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.27 ...\in \{1, 2, \dots, n\}$ such that $k \nmid
+	                                                   n(n-1)$.
+	! Undefined control sequence.
+	l.39 ...n=20$. $k \in \{1, 2, 3, 4, 5\}$. $3 \nmid
+	                                                   20$. This works!
+	! Undefined control sequence.
+	l.89 ...$k \in \{1, \dots, n\}$ such that $k \nmid
+	                                                   n(n-1)$, while ensuring a...
+[RECOVERED - PDF PRODUCED] answer_5162.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.60 504 = 2^
+	             3 * 3^2 * 7^1
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.61 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.61 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.61 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.62 Sum of all factors = (2^
+	                             0+2^1+2^2+2^3) * (3^0+3^1+3^2) * (7^0+7^1)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.63 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.63 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.63 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.70 Sum of odd factors = (2^
+	                             0) * (3^0+3^1+3^2) * (7^0+7^1)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.71 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.71 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.71
+[RECOVERED - PDF PRODUCED] answer_5391.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.23 ...  The condition $f(n) > 15$ means $n \nmid
+	                                                   15!$.
+	! Undefined control sequence.
+	l.25 ...est $n$ such that $15 \mid n$ and $n \nmid
+	                                                   15!$.
+	! Undefined control sequence.
+	l.49     *   We need $n \nmid
+	                              15!$.
+	! Undefined control sequence.
+	l.91 ...be the smallest $15m$ such that $15m \nmid
+	                                                   15!$.
+	! Undefined control sequence.
+	l.93         *   $15m \nmid
+	                            15!$ is equivalent to $m \nmid \frac{15!}{15} = ...
+	
+	! Undefined control sequence.
+	l.93 ... $15m \nmid 15!$ is equivalent to $m \nmid
+	                                                   \frac{15!}{15} = 14!$.
+[RECOVERED - PDF PRODUCED] answer_5495.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.65     *   $p^2 \equiv 1 \pmod{12}$ for $p \nmid
+	                                                   2$ and $p \nmid 3$.
+	! Undefined control sequence.
+	l.65 ... 1 \pmod{12}$ for $p \nmid 2$ and $p \nmid
+	                                                   3$.
+	! Undefined control sequence.
+	l.67 ...  $p$ is prime and $p > 3 \implies p \nmid
+	                                                   2, 3$.
+[RECOVERED - PDF PRODUCED] answer_5559.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	
+	! LaTeX Error: Command \end{quote} invalid in math mode.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.112 \end{quote}
+	                 Key idea: Identify the number of stamps from Brazil and Per...
+	
+	
+	! LaTeX Error: Something's wrong--perhaps a missing \item.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.112 \end{quote}
+	                 Key idea: Identify the number of stamps from Brazil and Per...
+	
+	
+	! LaTeX Error: Something's wrong--perhaps a missing \item.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.112 \end{quote}
+	                 Key idea: Identify the number of stamps from Brazil and Per...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.112 \end{quote}
+	                 Key idea: Identify the number of stamps from Brazil and Per...
+	
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.149 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.149 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.149 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.157 
+	      
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.157 
+	      
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.157
+[RECOVERED - PDF PRODUCED] answer_5896.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.14 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.14 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.14 
+	     
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.18 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.18 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.18
+[RECOVERED - PDF PRODUCED] answer_6706.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.18 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.18 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.18
+[RECOVERED - PDF PRODUCED] answer_8283.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.68 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.68 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.68
+[RECOVERED - PDF PRODUCED] answer_11548.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	
+	! LaTeX Error: Unicode character ≤ (U+2264)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.13 ...   Constraint: Use Python, be concise (≤
+	                                                   200 tokens), use fraction...
+[TEX ERROR] answer_11695.tex
+	LaTeX Errors:
+	No errors found in LaTeX output
+[RECOVERED - PDF PRODUCED] answer_12442.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}] [2]
+	(build_llm_answers_files/build_thread_5/answer_12442.aux) )
+	(see the transcript file for additional information)</usr/share/texlive/texmf-d
+	ist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fo
+	nts/type1/public/amsfonts/cm/cmbxti10.pfb></usr/share/texlive/texmf-dist/fonts/
+	type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/
+	public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
+	amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts
+	/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cm
+	ti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.p
+	fb>
+[RECOVERED - PDF PRODUCED] answer_10.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	Overfull \hbox (249.48871pt too wide) in paragraph at lines 67--67
+[RECOVERED - PDF PRODUCED] answer_881.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.12 
+	     
+	! Missing } inserted.
+	<inserted text> 
+	                }
+	l.12 
+	     
+	! Extra }, or forgotten \endgroup.
+	\par ...m \@noitemerr {\@@par }\fi \else {\@@par }
+	                                                  \fi 
+	l.12
+[RECOVERED - PDF PRODUCED] answer_2164.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Misplaced alignment tab character &.
+	<argument> 1st &
+	                 2nd are 6
+	l.46 ...P(\text{3rd is 6} | \text{1st & 2nd are 6}
+	                                                  )$. Let $D_1$ be the fair ...
+	
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.46 ...P(\text{3rd is 6} | \text{1st & 2nd are 6}
+	                                                  )$. Let $D_1$ be the fair ...
+	
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.46 ...P(\text{3rd is 6} | \text{1st & 2nd are 6}
+	                                                  )$. Let $D_1$ be the fair ...
+	
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.46 ...P(\text{3rd is 6} | \text{1st & 2nd are 6}
+	                                                  )$. Let $D_1$ be the fair ...
+	
+	! Misplaced alignment tab character &.
+	<argument> 1st &
+	                 2nd are 6
+	l.50 $P(\text{1st & 2nd are 6}
+	                              ) = P(6,6|D_1)P(D_1) + P(6,6|D_2)P(D_2)$
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.50 $P(\text{1st & 2nd are 6}
+	                              ) = P(6,6|D_1)P(D_1) + P(6,6|D_2)P(D_2)$
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.50 $P(\text{1st & 2nd are 6}
+	                              ) = P(6,6|D_1)P(D_1) + P(6,6|D_2)P(D_2)$
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.50 $P(\text{1st & 2nd are 6}
+	                              ) = P(6,6|D_1)P(D_1) + P(6,6|D_2)P(D_2)$
+	! Misplaced alignment tab character &.
+	<argument> 1st, 2nd &
+	                      3rd are 6
+	l.52 $P(\text{1st, 2nd & 3rd are 6}
+	                                   ) = P(6,6,6|D_1)P(D_1) + P(6,6,6|D_2)P(D_2)$
+	
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st, 2nd &
+	                                         3rd are 6
+	l.52 $P(\text{1st, 2nd & 3rd are 6}
+	                                   ) = P(6,6,6|D_1)P(D_1) + P(6,6,6|D_2)P(D_2)$
+	
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st, 2nd &
+	                                         3rd are 6
+	l.52 $P(\text{1st, 2nd & 3rd are 6}
+	                                   ) = P(6,6,6|D_1)P(D_1) + P(6,6,6|D_2)P(D_2)$
+	
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st, 2nd &
+	                                         3rd are 6
+	l.52 $P(\text{1st, 2nd & 3rd are 6}
+	                                   ) = P(6,6,6|D_1)P(D_1) + P(6,6,6|D_2)P(D_2)$
+	
+	! Misplaced alignment tab character &.
+	<argument> 1st &
+	                 2nd are 6
+	l.54 $P(\text{3rd is 6} | \text{1st & 2nd are 6}
+	                                                ) = \frac{P(\text{1st, 2nd &...
+	
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.54 $P(\text{3rd is 6} | \text{1st & 2nd are 6}
+	                                                ) = \frac{P(\text{1st, 2nd &...
+	
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.54 $P(\text{3rd is 6} | \text{1st & 2nd are 6}
+	                                                ) = \frac{P(\text{1st, 2nd &...
+	
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.54 $P(\text{3rd is 6} | \text{1st & 2nd are 6}
+	                                                ) = \frac{P(\text{1st, 2nd &...
+	
+	! Misplaced alignment tab character &.
+	<argument> 1st, 2nd &
+	                      3rd are 6
+	l.54 ... & 3rd are 6})}{P(\text{1st & 2nd are 6})}
+	                                                  $
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st, 2nd &
+	                                         3rd are 6
+	l.54 ... & 3rd are 6})}{P(\text{1st & 2nd are 6})}
+	                                                  $
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st, 2nd &
+	                                         3rd are 6
+	l.54 ... & 3rd are 6})}{P(\text{1st & 2nd are 6})}
+	                                                  $
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st, 2nd &
+	                                         3rd are 6
+	l.54 ... & 3rd are 6})}{P(\text{1st & 2nd are 6})}
+	                                                  $
+	! Misplaced alignment tab character &.
+	<argument> 1st &
+	                 2nd are 6
+	l.54 ... & 3rd are 6})}{P(\text{1st & 2nd are 6})}
+	                                                  $
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.54 ... & 3rd are 6})}{P(\text{1st & 2nd are 6})}
+	                                                  $
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.54 ... & 3rd are 6})}{P(\text{1st & 2nd are 6})}
+	                                                  $
+	! Misplaced alignment tab character &.
+	<argument> \firstchoice@false 1st &
+	                                    2nd are 6
+	l.54 ... & 3rd are 6})}{P(\text{1st & 2nd are 6})}
+	                                                  $
+	
+	Overfull \hbox (265.23857pt too wide) in paragraph at lines 91--91
+[RECOVERED - PDF PRODUCED] answer_2922.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+	nts/map/pdftex/updmap/pdftex.map}]
+	
+	! LaTeX Error: Unicode character √ (U+221A)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.107 ...\texttt{A=r*dir(45) = (10/√2, 10/√2)}
+	                                                  . \texttt{B = (10/√2, 10...
+	
+	
+	! LaTeX Error: Unicode character √ (U+221A)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.107 ...\texttt{A=r*dir(45) = (10/√2, 10/√2)}
+	                                                  . \texttt{B = (10/√2, 10...
+	
+	
+	! LaTeX Error: Unicode character √ (U+221A)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.107 ...2)}. \texttt{B = (10/√2, 10/√2 - 10)}
+	                                                  .
+	
+	! LaTeX Error: Unicode character √ (U+221A)
+	               not set up for use with LaTeX.
+	
+	See the LaTeX manual or LaTeX Companion for explanation.
+	Type  H <return>  for immediate help.
+	 ...                                              
+	                                                  
+	l.107 ...2)}. \texttt{B = (10/√2, 10/√2 - 10)}
+	                                                  .
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.151 Solution: x=5, y=-1, OB^
+	                              2=26
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.152 
+	      
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.153 Solution: x=-7, y=-5, OB^
+	                               2=74
+	! Missing $ inserted.
+	<inserted text> 
+	                $
+	l.154
+[GENERAL ERROR] answer_4349.tex
+	'utf-8' codec can't decode bytes in position 8335-8336: invalid continuation byte
+[RECOVERED - PDF PRODUCED] answer_10981.tex
+	LaTeX Errors:
+	(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+	! Undefined control sequence.
+	l.19 ...em: $a^{p-1} \equiv 1 \pmod p$ if $p \nmid
+	                                                   a$. Here $p=11$, so $a^{1...
