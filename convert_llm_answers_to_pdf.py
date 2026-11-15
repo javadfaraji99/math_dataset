@@ -6,6 +6,7 @@ import time
 from tqdm import tqdm
 import re
 import tempfile
+import sys
 
 
 def natural_key(fname):
@@ -232,16 +233,24 @@ def compile_tex_to_pdf(source_folder, compiled_pdf_folder, build_folder,
 
 if __name__ == "__main__":
     # === Paths ===
-    source_folder = "llm_answers"
-    compiled_pdf_folder = "compiled_llm_answers_pdfs"
-    build_folder = "build_llm_answers_files"
+    if len(sys.argv) != 3:
+        print("Usage: python compile.py <source_folder> <destination_folder>")
+        sys.exit(1)
 
-    log_file = "compilation_log_llm_answers.txt"
-    error_details_log = "error_details_log_llm_answers.txt"
-    execution_time_log = "execution_time_log_llm_answers.txt"
+    source_folder = sys.argv[1]
+    destination_folder = sys.argv[2]
+
+    compiled_pdf_folder = os.path.join(destination_folder, "compiled_llm_answers_pdfs")
+    build_folder = os.path.join(destination_folder, "build_llm_answers_files")
+
+    log_file = os.path.join(destination_folder, "compilation_log_llm_answers.txt")
+    error_details_log = os.path.join(destination_folder, "error_details_log_llm_answers.txt")
+    execution_time_log = os.path.join(destination_folder, "execution_time_log_llm_answers.txt")
+
+    os.makedirs(destination_folder, exist_ok=True)
 
     num_threads = os.cpu_count()
 
     compile_tex_to_pdf(source_folder, compiled_pdf_folder, build_folder,
-                       log_file, error_details_log, execution_time_log,
-                       num_threads=num_threads)
+                    log_file, error_details_log, execution_time_log,
+                    num_threads=num_threads)

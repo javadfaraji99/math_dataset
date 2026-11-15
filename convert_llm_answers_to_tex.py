@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import sys
 
 def escape_inline_code(s):
     s = s.replace("\\", "\\textbackslash{}")
@@ -24,12 +25,6 @@ def process_content(content):
                 lambda m: "\\texttt{" + escape_inline_code(m.group(1)) + "}",
                 text,
             )
-            text = re.sub(
-                r"<thought>(.*?)</thought>",
-                r"\\begin{quote}\\itshape\\textbf{Thought:}\\\\\n\1\n\\end{quote}",
-                text,
-                flags=re.DOTALL,
-            )
             result.append(text)
     return "\n".join(result)
 
@@ -51,23 +46,23 @@ def convert_json_to_tex(root_folder, output_folder):
             except (json.JSONDecodeError, IOError):
                 continue
 
-            messages = data.get("messages", [])
-            if not messages:
-                continue
-
-            first_user_idx = None
-            for i, msg in enumerate(messages):
-                if msg.get("role") == "user":
-                    first_user_idx = i
-                    break
-
-            if first_user_idx is None:
+            log = data.get("conversation_log", [])
+            if not log:
                 continue
 
             body_parts = []
-            for msg in messages[first_user_idx + 1:]:
-                role = msg.get("role")
-                content = msg.get("content", "")
+            started = False
+            for entry in log:
+                role = entry.get("role")
+                content = entry.get("content", "")
+                reasoning = entry.get("reasoning", "")
+
+                if not started:
+                    if role == "assistant":
+                        started = True
+                    else:
+                        continue
+
                 if role == "user":
                     body_parts.append(
                         "\\section*{User}\n\\begin{verbatim}\n"
@@ -75,7 +70,19 @@ def convert_json_to_tex(root_folder, output_folder):
                         + "\n\\end{verbatim}"
                     )
                 elif role == "assistant":
-                    body_parts.append("\\section*{Assistant}\n" + process_content(content))
+                    piece = "\\section*{Assistant}\n"
+                    if reasoning and reasoning.strip():
+                        piece += (
+                            "\\subsection*{Reasoning}\n"
+                            "\\begin{quote}\\itshape\n"
+                            + reasoning.strip()
+                            + "\n\\end{quote}\n"
+                        )
+                    piece += process_content(content)
+                    body_parts.append(piece)
+
+            if not body_parts:
+                continue
 
             body = "\n\n".join(body_parts)
 
@@ -97,4 +104,10 @@ def convert_json_to_tex(root_folder, output_folder):
                 f.write(tex)
 
 if __name__ == "__main__":
-    convert_json_to_tex("/home/javad/Desktop/supernova/result_level_5_gemma_200_TLs0_user_v3.9python_token_limitation_t1", "/home/javad/Desktop/copy/project_dataset/math_dataset/llm_answers")
+    if len(sys.argv) != 3:
+        print("Usage: python convert_llm_answers_to_tex.py <source_folder> <destination_folder>")
+        sys.exit(1)
+
+    source_path = sys.argv[1]
+    destination_path = sys.argv[2]
+    convert_json_to_tex(source_path, destination_path)
